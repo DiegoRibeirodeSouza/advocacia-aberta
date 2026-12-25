@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l8987.json",
       "colecao": "artigos",
-      "sha256": "9f3b38cc1b65edde686c49b90f2f150464e3649c975462941a086e7f9358105d",
+      "sha256": "f01d73a4a3c07f80535558e298a8723294be4e2a61bb2f20fc0c8908dbf8e630",
       "total_registros": 52,
-      "gerado_em": "2026-12-14T21:10:12+00:00"
+      "gerado_em": "2026-12-25T15:49:57+00:00"
     },
     "relacao": {
       "chave": "numero",

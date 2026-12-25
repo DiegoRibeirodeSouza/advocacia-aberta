@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_ld.json",
       "colecao": "artigos",
-      "sha256": "16a0275c04b9a3f89eb78f16e520a2f6bb237eddd25063003c50422a3f8005cb",
+      "sha256": "c41caa35e316667349e969678b0a4fe2f7107b65536f8b21a0affa56a87397e4",
       "total_registros": 99,
-      "gerado_em": "2026-12-14T21:10:02+00:00"
+      "gerado_em": "2026-12-25T15:50:05+00:00"
     },
     "relacao": {
       "chave": "numero",

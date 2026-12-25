@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l8245.json",
       "colecao": "artigos",
-      "sha256": "dfea4c5f686bfe54b6199005873697ab7a2251539e40ad08b1c9e4657496b02e",
+      "sha256": "2e668bd078da6794b923c815d0c39e79f883fd42b638a711e842733d5556eb64",
       "total_registros": 91,
-      "gerado_em": "2026-12-14T21:10:14+00:00"
+      "gerado_em": "2026-12-25T15:50:03+00:00"
     },
     "relacao": {
       "chave": "numero",

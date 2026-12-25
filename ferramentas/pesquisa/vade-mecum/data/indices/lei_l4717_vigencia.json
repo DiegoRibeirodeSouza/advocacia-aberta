@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l4717.json",
       "colecao": "artigos",
-      "sha256": "baa93b1c33024b71b96be4265b42b6a599d773ba10d06cfac223f6b2020e0c00",
+      "sha256": "d9d0e0b1caaa21aed4c9a98b9c818f58b4c248d4f3cebdfeb028373f7b4a0694",
       "total_registros": 22,
-      "gerado_em": "2026-12-14T21:10:12+00:00"
+      "gerado_em": "2026-12-25T15:49:57+00:00"
     },
     "relacao": {
       "chave": "numero",

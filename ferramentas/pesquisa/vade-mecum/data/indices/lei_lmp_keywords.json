@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_lmp.json",
       "colecao": "artigos",
-      "sha256": "96fbfe011b4b19612a9529f333e01e7a0e1b827f05a863b3efa2197d1a3a668d",
+      "sha256": "2d8fb32a57919f81efc713b54bd5fa897916bf819575d6097b6ab9b42a22501b",
       "total_registros": 57,
-      "gerado_em": "2026-12-14T21:10:02+00:00"
+      "gerado_em": "2026-12-25T15:50:06+00:00"
     },
     "relacao": {
       "chave": "numero",

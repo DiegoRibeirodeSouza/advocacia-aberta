@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l9455.json",
       "colecao": "artigos",
-      "sha256": "c45f6725648bfd16479ba7971ace5525ee2ff1ea059cd88f0275565dbd2450a8",
+      "sha256": "81888f581d4897a0d4794c8cc48a0fc3d1b872c214ae435983daad799b59de59",
       "total_registros": 4,
-      "gerado_em": "2026-10-18T12:49:53+00:00"
+      "gerado_em": "2026-12-25T15:50:10+00:00"
     },
     "relacao": {
       "chave": "numero",

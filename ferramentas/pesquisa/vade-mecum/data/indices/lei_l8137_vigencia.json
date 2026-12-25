@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l8137.json",
       "colecao": "artigos",
-      "sha256": "4a6568d5109d0a6d9aabad953addce403c7af254d355222c2eec5dcf0b9fc8ee",
+      "sha256": "bfb9ff17047073fc54fe71633bc4574343ef61ed19d879874e7a3c34aa1186e9",
       "total_registros": 23,
-      "gerado_em": "2026-10-18T12:49:53+00:00"
+      "gerado_em": "2026-12-25T15:50:10+00:00"
     },
     "relacao": {
       "chave": "numero",

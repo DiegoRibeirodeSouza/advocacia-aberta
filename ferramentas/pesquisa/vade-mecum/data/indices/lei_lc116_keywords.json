@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_lc116.json",
       "colecao": "artigos",
-      "sha256": "50dbf24533fa9060f93a576e526e31d22657b7ccb21743ecde89320ff8e5a086",
+      "sha256": "7437c46ee0db89a50ef04298dca547f96f10b9557334157fa9129df1be2fdce2",
       "total_registros": 12,
-      "gerado_em": "2026-10-18T12:50:06+00:00"
+      "gerado_em": "2026-12-25T15:50:15+00:00"
     },
     "relacao": {
       "chave": "numero",

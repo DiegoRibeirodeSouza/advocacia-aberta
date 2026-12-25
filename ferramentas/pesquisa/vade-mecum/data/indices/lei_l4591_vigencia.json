@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l4591.json",
       "colecao": "artigos",
-      "sha256": "a229541af434d1813de184b76a59e28347ea5764f5ebf28f34b4e9ee9f9db8c5",
+      "sha256": "fdd20b0faabb4c86c732a8c6c68eb7a46092a154cc3d87fb728155316c03b7d7",
       "total_registros": 86,
-      "gerado_em": "2026-12-14T21:10:14+00:00"
+      "gerado_em": "2026-12-25T15:50:03+00:00"
     },
     "relacao": {
       "chave": "numero",

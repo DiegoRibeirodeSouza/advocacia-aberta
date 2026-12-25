@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l8072.json",
       "colecao": "artigos",
-      "sha256": "8ef2d6e6b1eb6f14213aa2df9bebb010238a7aec2bd83333846a923e839de65d",
+      "sha256": "71e76be12fea758512110079a6d884402abcad35eb156fa3bd9b19324756939a",
       "total_registros": 13,
-      "gerado_em": "2026-10-18T12:49:53+00:00"
+      "gerado_em": "2026-12-25T15:50:10+00:00"
     },
     "relacao": {
       "chave": "numero",

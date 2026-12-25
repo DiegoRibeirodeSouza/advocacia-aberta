@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_ctn.json",
       "colecao": "artigos",
-      "sha256": "f6b4636f3885a8c414db1fd3c25753421bc894002378fba944921537ae0eb517",
+      "sha256": "8084e4ec946efe4cd83d96ddd862d12f3d65dec9305011157106df545a69661c",
       "total_registros": 229,
-      "gerado_em": "2026-12-14T21:10:02+00:00"
+      "gerado_em": "2026-12-25T15:50:05+00:00"
     },
     "relacao": {
       "chave": "numero",

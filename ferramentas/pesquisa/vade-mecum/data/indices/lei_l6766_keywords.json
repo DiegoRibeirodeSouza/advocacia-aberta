@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l6766.json",
       "colecao": "artigos",
-      "sha256": "7b07955b7c77416c12a1fcd2c4be178ffb91720b65a5bafc03b7386e490af8c7",
+      "sha256": "ec83bf5457f3f3466f92b9b1da87b2229a3e31b0ed7af516bb7e415ab82c244b",
       "total_registros": 66,
-      "gerado_em": "2026-12-14T21:10:14+00:00"
+      "gerado_em": "2026-12-25T15:50:03+00:00"
     },
     "relacao": {
       "chave": "numero",

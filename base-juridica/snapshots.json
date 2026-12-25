@@ -30,39 +30,39 @@
       }
     },
     "flash_temas_stj.json": {
-      "versao": 11,
-      "sha256": "807e969a957dab8a2575511e7f4561572d471be16771edf30e8fb4b0e5d6241c",
-      "gerado_em": "2026-12-14T21:13:19+00:00",
-      "registros": 1497,
+      "versao": 12,
+      "sha256": "2f0ce2ce81bb5b7fe09a64ad92092e7dc9566b811c2e087031739fa2a4ec6d11",
+      "gerado_em": "2026-12-25T15:51:04+00:00",
+      "registros": 1513,
       "colecao": "temas",
       "mudancas": {
-        "adicionados": 23,
+        "adicionados": 16,
         "removidos": 0,
-        "alterados": 39,
+        "alterados": 26,
         "amostra_adicionados": [
-          "1475",
-          "1476",
-          "1477",
-          "1478",
-          "1479",
-          "1480",
-          "1481",
-          "1482",
-          "1483",
-          "1484"
+          "1498",
+          "1499",
+          "1500",
+          "1501",
+          "1502",
+          "1503",
+          "1504",
+          "1505",
+          "1506",
+          "1507"
         ],
         "amostra_removidos": [],
         "amostra_alterados": [
-          "1079",
-          "1080",
-          "1124",
-          "1129",
-          "1180",
-          "1211",
-          "1242",
-          "1251",
-          "1254",
-          "1270"
+          "1162",
+          "1163",
+          "1228",
+          "1301",
+          "1334",
+          "1339",
+          "1361",
+          "1362",
+          "1370",
+          "1396"
         ]
       }
     },
@@ -130,27 +130,18 @@
       }
     },
     "lei_adct.json": {
-      "versao": 8,
-      "sha256": "26f8100a5ee0ae32a3cb33f11ed515a2707f4f67368c0311c980d37b20b282c7",
-      "gerado_em": "2026-12-14T21:10:00+00:00",
+      "versao": 9,
+      "sha256": "7e38d9c2e066bb340a806fc3f887b62587e3261dc5c1e7b0afaa02d594110825",
+      "gerado_em": "2026-12-25T15:50:01+00:00",
       "registros": 151,
       "colecao": "artigos",
       "mudancas": {
-        "adicionados": 3,
+        "adicionados": 0,
         "removidos": 0,
-        "alterados": 4,
-        "amostra_adicionados": [
-          "126-A",
-          "139",
-          "140"
-        ],
+        "alterados": 0,
+        "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "126",
-          "127",
-          "138",
-          "76"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_cag.json": {
@@ -210,20 +201,18 @@
       }
     },
     "lei_cc.json": {
-      "versao": 9,
-      "sha256": "10af45e018a43be91071121bdf91745be6d1e7b5b03a30b372888264e95ae3a6",
-      "gerado_em": "2026-12-14T21:10:00+00:00",
+      "versao": 10,
+      "sha256": "f4c116380354e7402db4f37f2a8c470613e7582e9be305c1544427129c1cc75f",
+      "gerado_em": "2026-12-25T15:50:02+00:00",
       "registros": 2084,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "206"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_ccom.json": {
@@ -242,9 +231,9 @@
       }
     },
     "lei_cdc.json": {
-      "versao": 9,
-      "sha256": "0879320a0e802212415797939452163aa58c7a615ff4d5da54940846212578b0",
-      "gerado_em": "2026-12-14T21:10:00+00:00",
+      "versao": 10,
+      "sha256": "a665f70db304ce1ec745327b8115fdd0d8165c56d748505c159da8e94ad9491b",
+      "gerado_em": "2026-12-25T15:50:02+00:00",
       "registros": 131,
       "colecao": "artigos",
       "mudancas": {
@@ -257,9 +246,9 @@
       }
     },
     "lei_ce.json": {
-      "versao": 9,
-      "sha256": "11d2ffe00c47471477f690a54b705cd5eea7bcfa8c3c5db419a0ed8f3924ab27",
-      "gerado_em": "2026-12-14T21:10:00+00:00",
+      "versao": 10,
+      "sha256": "c7ab719d8189858699e12dcdc48cb712588fb4822593291a8cd346cd0bf6c050",
+      "gerado_em": "2026-12-25T15:50:02+00:00",
       "registros": 387,
       "colecao": "artigos",
       "mudancas": {
@@ -272,36 +261,20 @@
       }
     },
     "lei_cf.json": {
-      "versao": 9,
-      "sha256": "d366ec101c3d7cd7020d417dde1fa3f015cf03ad7a9389ecfaedace98c8621c8",
-      "gerado_em": "2026-12-14T21:10:00+00:00",
+      "versao": 10,
+      "sha256": "aeca563482140447066926080ce4d122a8357b4004df4b6e4433de7cbf5f9d38",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 283,
       "colecao": "artigos",
       "mudancas": {
-        "adicionados": 7,
+        "adicionados": 0,
         "removidos": 0,
-        "alterados": 24,
-        "amostra_adicionados": [
-          "144-A",
-          "144-B",
-          "164-B",
-          "164-C",
-          "165-A",
-          "165-B",
-          "175-A"
-        ],
+        "alterados": 2,
+        "amostra_adicionados": [],
         "amostra_removidos": [],
         "amostra_alterados": [
-          "100",
-          "103-B",
-          "109",
-          "130-A",
-          "144",
-          "145",
-          "149",
-          "15",
-          "164-A",
-          "165"
+          "5",
+          "7"
         ]
       }
     },
@@ -321,20 +294,18 @@
       }
     },
     "lei_clt.json": {
-      "versao": 9,
-      "sha256": "6bbd3d6cfe036172bacfb50cba0a5c858a3c5e5da883bd02e5760c96072eb9c1",
-      "gerado_em": "2026-12-14T21:10:01+00:00",
+      "versao": 10,
+      "sha256": "1ec7b058d0318e035ecc037282aac964a20298a40fa7a04da120bf78b010c330",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 1027,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "840"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_cmin.json": {
@@ -353,38 +324,33 @@
       }
     },
     "lei_cp.json": {
-      "versao": 9,
-      "sha256": "e7652478667233c9d2ad355a00e2bd62fec1c8034eebb60588942464eee923ef",
-      "gerado_em": "2026-12-14T21:10:01+00:00",
+      "versao": 10,
+      "sha256": "3348acd0bd3dceab7c15ea7867eca74de08ff1fa83b3b8e0a0d15f6795c6af0b",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 432,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 2,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "181",
-          "182"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_cpc.json": {
-      "versao": 9,
-      "sha256": "b552daaba43af994578ea771e69bfca3d3aa9cd60d51df6baa5b1178d1ccc7cd",
-      "gerado_em": "2026-12-14T21:10:01+00:00",
+      "versao": 10,
+      "sha256": "5117e0044b2a3f5afde3fd5d0509ca3012a4b090b14659909c92948fdfc33371",
+      "gerado_em": "2026-12-25T15:50:04+00:00",
       "registros": 1074,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "1041"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_cpm.json": {
@@ -403,9 +369,9 @@
       }
     },
     "lei_cpp.json": {
-      "versao": 9,
-      "sha256": "c7f585d0bea86edc8dde95864f8c011896726d2b7ef66575bf656a9be02113bf",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "a4f531a9abb1bf10298a6b5c6c08beec213d68eca457d1b1515e275d279cf6e3",
+      "gerado_em": "2026-12-25T15:50:04+00:00",
       "registros": 849,
       "colecao": "artigos",
       "mudancas": {
@@ -433,9 +399,9 @@
       }
     },
     "lei_ctb.json": {
-      "versao": 9,
-      "sha256": "0a2ea9617951815e39688c3379154b9beb558a673f687453e8f8886900b7d52e",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "f82fe833e6e254398745e2b73881425192d3bdc0c314100ecc27ce17e1bbfa3d",
+      "gerado_em": "2026-12-25T15:50:05+00:00",
       "registros": 391,
       "colecao": "artigos",
       "mudancas": {
@@ -448,9 +414,9 @@
       }
     },
     "lei_ctn.json": {
-      "versao": 9,
-      "sha256": "f6b4636f3885a8c414db1fd3c25753421bc894002378fba944921537ae0eb517",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "8084e4ec946efe4cd83d96ddd862d12f3d65dec9305011157106df545a69661c",
+      "gerado_em": "2026-12-25T15:50:05+00:00",
       "registros": 229,
       "colecao": "artigos",
       "mudancas": {
@@ -553,9 +519,9 @@
       }
     },
     "lei_d70235.json": {
-      "versao": 4,
-      "sha256": "716baafdee108974508321db84b3c9ea68821192c5e809a4fb6ee615452fccf4",
-      "gerado_em": "2026-10-18T12:50:03+00:00",
+      "versao": 5,
+      "sha256": "2b6db884b25ec9da328b87b2a7e1b7048522cc9a34a0d58a0b27438c2eb9ee7e",
+      "gerado_em": "2026-12-25T15:50:14+00:00",
       "registros": 75,
       "colecao": "artigos",
       "mudancas": {
@@ -643,35 +609,24 @@
       }
     },
     "lei_dl1598.json": {
-      "versao": 4,
-      "sha256": "8e89a4d9c761ff424ed0e183f1e2cefc1962abde8a8a3d94eb5b49e90e1bdf9d",
-      "gerado_em": "2026-10-18T12:50:03+00:00",
+      "versao": 5,
+      "sha256": "d2c5f9626b97dba807441f952194bc970cadd3bf9b6f207ab2632ee0d27a4c5d",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 71,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 22,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "10",
-          "12",
-          "14",
-          "17",
-          "19",
-          "20",
-          "23",
-          "24-B",
-          "25",
-          "29"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_dl167.json": {
-      "versao": 6,
-      "sha256": "dc1acf9ba509c3b81b82447142390a274cc3907b44ad7bc8162cae92ced52546",
-      "gerado_em": "2026-12-14T21:10:14+00:00",
+      "versao": 7,
+      "sha256": "7f6acdb9fd60625bd449af8ef9320a0ae1a88d8d7eab1b89bab3c4bcc01cdab3",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 84,
       "colecao": "artigos",
       "mudancas": {
@@ -684,9 +639,9 @@
       }
     },
     "lei_dl3365.json": {
-      "versao": 5,
-      "sha256": "4e39299c29dba246cf2d2acfe28ae2ae407e82be03e47a5306b40311629d228d",
-      "gerado_em": "2026-12-14T21:10:11+00:00",
+      "versao": 6,
+      "sha256": "15d17f9f545c77f597edf0abbec3a78c1b3bf2e0d0d4d9b36df85ea9f09045b4",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 49,
       "colecao": "artigos",
       "mudancas": {
@@ -729,22 +684,18 @@
       }
     },
     "lei_eca.json": {
-      "versao": 9,
-      "sha256": "447681f033066b4f08921f4c9c9aa1d7df96bc95559e4daccff763e03112c42c",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "54c3a83600be4943ee9039a0ea1812a05fa32f60e3f4200c5edbc1d2ee5d7f31",
+      "gerado_em": "2026-12-25T15:50:05+00:00",
       "registros": 329,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 3,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "54",
-          "56",
-          "57"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_ecid.json": {
@@ -1048,9 +999,9 @@
       }
     },
     "lei_l10522.json": {
-      "versao": 3,
-      "sha256": "55ba04f1b90d1bb4668ec564bdc357cf486b057032d10ff878950719c811a671",
-      "gerado_em": "2026-10-18T12:50:04+00:00",
+      "versao": 4,
+      "sha256": "27b624bc8ce8482065b44e017b57d9e31dc7b720761aa5aa31648070f00575c6",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 68,
       "colecao": "artigos",
       "mudancas": {
@@ -1063,9 +1014,9 @@
       }
     },
     "lei_l10637.json": {
-      "versao": 4,
-      "sha256": "b1b3cf67561318a05ddacb546b66d2e3f9d1227bc84067bf341973d58b151049",
-      "gerado_em": "2026-10-18T12:50:04+00:00",
+      "versao": 5,
+      "sha256": "1e4702b0fec4fdfda63c0875a03300263fa941ea9bc1e322280b319c9055ebe7",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 65,
       "colecao": "artigos",
       "mudancas": {
@@ -1093,20 +1044,18 @@
       }
     },
     "lei_l10684.json": {
-      "versao": 3,
-      "sha256": "2692ac9cd9f6fbe9d668670effbe1e00d7859ecef5de3d8e5561fb87614b7133",
-      "gerado_em": "2026-10-18T12:50:04+00:00",
+      "versao": 4,
+      "sha256": "f5b2ecd0ebde5a45d609b17af1c8bbafcd97b63b6ef594893c412a7d21622d95",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 29,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "21"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_l10779.json": {
@@ -1140,9 +1089,9 @@
       }
     },
     "lei_l10833.json": {
-      "versao": 4,
-      "sha256": "8e55387031ab7b1a5a95a722e002289df580280f9007b595d345fbea2ad757fc",
-      "gerado_em": "2026-10-18T12:50:04+00:00",
+      "versao": 5,
+      "sha256": "ec4eb02a290e2f661aadfbdfb577bf807bf13a78ca120194faa51b2ef8ca3c17",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 95,
       "colecao": "artigos",
       "mudancas": {
@@ -1155,9 +1104,9 @@
       }
     },
     "lei_l10865.json": {
-      "versao": 4,
-      "sha256": "2392b2ba22df37e7d27f7363d7b1af6a562be4b559ac1445754990c18ff64fb5",
-      "gerado_em": "2026-10-18T12:50:05+00:00",
+      "versao": 5,
+      "sha256": "39e98d880d00666611ee8620476607e27d4a13c413a136493fdddf88cf08894f",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 55,
       "colecao": "artigos",
       "mudancas": {
@@ -1230,9 +1179,9 @@
       }
     },
     "lei_l11079.json": {
-      "versao": 6,
-      "sha256": "2930e8a09be8cd47595b774ba153f9e9b9d3844150a3a66eba4b153de3a2865a",
-      "gerado_em": "2026-12-14T21:10:11+00:00",
+      "versao": 7,
+      "sha256": "f82d01de08a7fd963fca0c71ae8182b1d0dbe0113caa337eb94dd0ae67fafb8e",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 32,
       "colecao": "artigos",
       "mudancas": {
@@ -1245,9 +1194,9 @@
       }
     },
     "lei_l11107.json": {
-      "versao": 5,
-      "sha256": "6a215ce09ad3593e1a5242424ee59843133efc91ceb44d3c0c7ba1c39805d526",
-      "gerado_em": "2026-12-14T21:10:11+00:00",
+      "versao": 6,
+      "sha256": "bce53b4c9aa9f0df7467482b1049a0d8c36e5454082ef900efe381c8f46ec4ce",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 22,
       "colecao": "artigos",
       "mudancas": {
@@ -1305,9 +1254,9 @@
       }
     },
     "lei_l11445.json": {
-      "versao": 6,
-      "sha256": "198427bc35cfdee03e04739081ad404a492f475a279848a6cd22cdf2f47e1868",
-      "gerado_em": "2026-12-14T21:10:11+00:00",
+      "versao": 7,
+      "sha256": "f8c25a86239386062a4b8165625bf9d596d0e62d010de8f2d069f13f1dd6e9c5",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 91,
       "colecao": "artigos",
       "mudancas": {
@@ -1416,27 +1365,19 @@
       }
     },
     "lei_l11977.json": {
-      "versao": 6,
-      "sha256": "54dea6e8904ec6695545862cd1d7718f5622a108bd78b7f489f2104c3d253e73",
-      "gerado_em": "2026-12-14T21:10:14+00:00",
+      "versao": 7,
+      "sha256": "0fff4b56efd6f706638f1cd2ef1203ec8dbf86676e3228808f46b64728d939f6",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 80,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 9,
+        "alterados": 1,
         "amostra_adicionados": [],
         "amostra_removidos": [],
         "amostra_alterados": [
-          "20",
-          "21",
-          "24",
-          "27",
-          "27-A",
-          "28",
-          "30",
-          "30-A",
-          "8-A"
+          "20"
         ]
       }
     },
@@ -1486,9 +1427,9 @@
       }
     },
     "lei_l12153.json": {
-      "versao": 5,
-      "sha256": "9e184b8785645649f3ee30b8bf6057e8ac9869239261ebcaac85ceb5e5f05e55",
-      "gerado_em": "2026-12-14T21:10:11+00:00",
+      "versao": 6,
+      "sha256": "952f3b4ffe07541122469fc537971b6b39ebdd5a131fea6fc2fe9bc5772f898b",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 28,
       "colecao": "artigos",
       "mudancas": {
@@ -1645,24 +1586,18 @@
       }
     },
     "lei_l12850.json": {
-      "versao": 5,
-      "sha256": "9e3d0af5fae42d2dfec088aafa8e67addf008fd2c03cef997c43443b835a9547",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 6,
+      "sha256": "3148ca5b36f842b220d38e6473b974d1b58192af16537bb5ccfe1f9824b31d51",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 36,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 5,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "1",
-          "2",
-          "4",
-          "5",
-          "7"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_l12865.json": {
@@ -1681,9 +1616,9 @@
       }
     },
     "lei_l13019.json": {
-      "versao": 6,
-      "sha256": "e76a7dd77f4d12cede9f370069e498d367da2c4f724e167d5de9979a037f0df6",
-      "gerado_em": "2026-12-14T21:10:11+00:00",
+      "versao": 7,
+      "sha256": "df9355d94a04329d2120e55b607e61e6cfdf377354057e67d89b65cb863fe42d",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 100,
       "colecao": "artigos",
       "mudancas": {
@@ -1794,9 +1729,9 @@
       }
     },
     "lei_l13260.json": {
-      "versao": 4,
-      "sha256": "016160e60ad29ae9da08c8cce078d61980027a02b3738fbb8908a89ae6c71c51",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 5,
+      "sha256": "0538b807246a2fc9096b14bb7652f164e615e6f75a9f7a62f13bb22c1a2bfb57",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 20,
       "colecao": "artigos",
       "mudancas": {
@@ -1824,9 +1759,9 @@
       }
     },
     "lei_l13303.json": {
-      "versao": 6,
-      "sha256": "7221ef6c21d18514e01f5d22a1fd721f5c5b8ff330a7076d89cdc69f050ea4c8",
-      "gerado_em": "2026-12-14T21:10:11+00:00",
+      "versao": 7,
+      "sha256": "1ef70eb595ff5835c1bb32e907780d9dacdd2052ce689c9d26c4f6efe48aca0f",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 98,
       "colecao": "artigos",
       "mudancas": {
@@ -1869,9 +1804,9 @@
       }
     },
     "lei_l13460.json": {
-      "versao": 6,
-      "sha256": "e36b90d7df3b27c9164b3a5371814c7744253645283fc2561c1484abfa9aa07a",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 7,
+      "sha256": "da70d19fdbf67baedd9c079234a283901310a780c01741eee30c259cdde8b214",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 26,
       "colecao": "artigos",
       "mudancas": {
@@ -1884,9 +1819,9 @@
       }
     },
     "lei_l13465.json": {
-      "versao": 6,
-      "sha256": "8ca58e678a6b3043bdb84f2ca6c23d165c07761d82da64fb4212567ef63faefe",
-      "gerado_em": "2026-12-14T21:10:14+00:00",
+      "versao": 7,
+      "sha256": "0c8ade63e1048f939da30f1e1009aeca3232b79de19c3ade49f9b85b9a12d5cf",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 111,
       "colecao": "artigos",
       "mudancas": {
@@ -1961,9 +1896,9 @@
       }
     },
     "lei_l13777.json": {
-      "versao": 6,
-      "sha256": "cb27e4083c017b854554bbebec6882c58145eb0745e68dd405018109dfb70b08",
-      "gerado_em": "2026-12-14T21:10:14+00:00",
+      "versao": 7,
+      "sha256": "304b52a108a90c015a505113aa99f2ab118faffd71fa5873c933b4e1bbd81df6",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 3,
       "colecao": "artigos",
       "mudancas": {
@@ -1976,9 +1911,9 @@
       }
     },
     "lei_l13786.json": {
-      "versao": 5,
-      "sha256": "be3ace500ae5455f70a383679725b24c29efdc8797e11c8e5f1642d4ac07a277",
-      "gerado_em": "2026-12-14T21:10:14+00:00",
+      "versao": 6,
+      "sha256": "617276189edf4af4dd7314d63dd1db950a95bdcb8982b1ec8ed21a0be5984401",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 4,
       "colecao": "artigos",
       "mudancas": {
@@ -1991,9 +1926,9 @@
       }
     },
     "lei_l13848.json": {
-      "versao": 6,
-      "sha256": "32a870cd1db3d574c92899a4560f1c67e50c9d38d4d9e945c4947d4e4d65b8c8",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 7,
+      "sha256": "9e90ae884c442ff8f0def680672ddcc9c19dc9b5d8b63ef77bcb09c4a46018e1",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 53,
       "colecao": "artigos",
       "mudancas": {
@@ -2006,9 +1941,9 @@
       }
     },
     "lei_l13869.json": {
-      "versao": 5,
-      "sha256": "2c4c99d01545d00431f3b7fc8a1649825bc83f1b93e6b8219b6fda7891a6aa98",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 6,
+      "sha256": "ac00b11a7c6203466a674cd1ed2a23bd0cb4321bd85531c328399de0abc909e8",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 46,
       "colecao": "artigos",
       "mudancas": {
@@ -2053,32 +1988,24 @@
       }
     },
     "lei_l13988.json": {
-      "versao": 4,
-      "sha256": "c6f0277aac85e6147f5f82b10945ca4dc42fc32065d1883c568d8b60607ac13f",
-      "gerado_em": "2026-10-18T12:50:05+00:00",
+      "versao": 5,
+      "sha256": "5d2c7c751af24534396bc5ba3a695b2849ee453cbabeee9f532dd4eac455850f",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 39,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 7,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "1",
-          "11",
-          "14",
-          "17",
-          "19",
-          "2",
-          "27-A"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_l14026.json": {
-      "versao": 5,
-      "sha256": "3e44e7f3644c136e815bf4c24075557525851e48f5a17ef69a7526df61f6f3dc",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 6,
+      "sha256": "55514ed601c9be76a5c18da02890d3aad4a6472a86dcba1e67d36dac7883755c",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 24,
       "colecao": "artigos",
       "mudancas": {
@@ -2091,9 +2018,9 @@
       }
     },
     "lei_l14063.json": {
-      "versao": 5,
-      "sha256": "13d8c7776e43831cc71e719627828ece27a58ec980366d9566391e5200f4fc3f",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 6,
+      "sha256": "6498e7d538fc00c74eb323d41517e460f736a8426a9542b90fa85407be180b16",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 21,
       "colecao": "artigos",
       "mudancas": {
@@ -2121,9 +2048,9 @@
       }
     },
     "lei_l14129.json": {
-      "versao": 6,
-      "sha256": "3fc6ad1b30a093071c326ea5d4c7d851cb34f667b56999991bed83f72288c1e2",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 7,
+      "sha256": "04e670fe3a4e9316a138337b61183ae2d0e7880ac0c544a9cfd3759c355ae40c",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 55,
       "colecao": "artigos",
       "mudancas": {
@@ -2226,9 +2153,9 @@
       }
     },
     "lei_l14344.json": {
-      "versao": 5,
-      "sha256": "30609c2d32372418342eb46e64b5d5343a697f79b878539e4ea68ca06e10650b",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 6,
+      "sha256": "b7e0702d2ce60f4d15fe66078e4a81feb23937b07206d8cbb64dc4cbaf4b0120",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 34,
       "colecao": "artigos",
       "mudancas": {
@@ -2350,9 +2277,9 @@
       }
     },
     "lei_l1521.json": {
-      "versao": 4,
-      "sha256": "89431aa282720e48e386c17ef88f2575f6bd30a90a8a3a2fa3cd86d377002e6d",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 5,
+      "sha256": "db5757ab2d93fef0cc8eedfc5ae65f0272fe16eebfd01cc3fae7140ebcdf8808",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 34,
       "colecao": "artigos",
       "mudancas": {
@@ -2410,9 +2337,9 @@
       }
     },
     "lei_l4591.json": {
-      "versao": 6,
-      "sha256": "a229541af434d1813de184b76a59e28347ea5764f5ebf28f34b4e9ee9f9db8c5",
-      "gerado_em": "2026-12-14T21:10:14+00:00",
+      "versao": 7,
+      "sha256": "fdd20b0faabb4c86c732a8c6c68eb7a46092a154cc3d87fb728155316c03b7d7",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 86,
       "colecao": "artigos",
       "mudancas": {
@@ -2440,9 +2367,9 @@
       }
     },
     "lei_l4717.json": {
-      "versao": 5,
-      "sha256": "baa93b1c33024b71b96be4265b42b6a599d773ba10d06cfac223f6b2020e0c00",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 6,
+      "sha256": "d9d0e0b1caaa21aed4c9a98b9c818f58b4c248d4f3cebdfeb028373f7b4a0694",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 22,
       "colecao": "artigos",
       "mudancas": {
@@ -2784,9 +2711,9 @@
       }
     },
     "lei_l6766.json": {
-      "versao": 6,
-      "sha256": "7b07955b7c77416c12a1fcd2c4be178ffb91720b65a5bafc03b7386e490af8c7",
-      "gerado_em": "2026-12-14T21:10:14+00:00",
+      "versao": 7,
+      "sha256": "ec83bf5457f3f3466f92b9b1da87b2229a3e31b0ed7af516bb7e415ab82c244b",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 66,
       "colecao": "artigos",
       "mudancas": {
@@ -2906,9 +2833,9 @@
       }
     },
     "lei_l7492.json": {
-      "versao": 4,
-      "sha256": "aa34007dae90693741dc57f86a5b3d497cf3c677023700801a963d92b09d0b61",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 5,
+      "sha256": "4787a387583ca35f920f9cf84f7118681ed4558d5a2a9bd69a2bfe1f750467ab",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 35,
       "colecao": "artigos",
       "mudancas": {
@@ -2921,27 +2848,26 @@
       }
     },
     "lei_l7689.json": {
-      "versao": 3,
-      "sha256": "d757ea1c397e871e5ce546be7b847a2687a8f1a7c65a6c53d6c1137b1bdfb6e9",
-      "gerado_em": "2026-10-18T12:50:05+00:00",
+      "versao": 4,
+      "sha256": "9caf71d098201dea2dbfaf63d8d0d2d1d55c12cb001841f07418ff98a3703def",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 13,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 2,
+        "alterados": 1,
         "amostra_adicionados": [],
         "amostra_removidos": [],
         "amostra_alterados": [
-          "2",
           "3"
         ]
       }
     },
     "lei_l7713.json": {
-      "versao": 3,
-      "sha256": "672ae6408dc43aff36eb6a60388f645d0cd097d80ddd3033586b4c453b41140a",
-      "gerado_em": "2026-10-18T12:50:05+00:00",
+      "versao": 4,
+      "sha256": "b7426d200d147e6884139724669419633dcfe44041a167aac814804ca62ca73b",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 58,
       "colecao": "artigos",
       "mudancas": {
@@ -2954,9 +2880,9 @@
       }
     },
     "lei_l7716.json": {
-      "versao": 4,
-      "sha256": "6c02ec7ed863151e052c21c81505ed85785ed5644584dc37f3fe0f092a135410",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 5,
+      "sha256": "7fe39721bc3a09a48499d48ec545562a15be702eabf67a8facf10fe9349a383f",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 27,
       "colecao": "artigos",
       "mudancas": {
@@ -2986,20 +2912,18 @@
       }
     },
     "lei_l7960.json": {
-      "versao": 4,
-      "sha256": "643c831ed74e28acf03501b99a155812dca54a22eecfab967c8282dc7da174b7",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 5,
+      "sha256": "40b64219d2dd7c1716e4d69a4ed92ac1ff6436e1a298f0fa9d5185c98c3c0a5e",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 7,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "2"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_l7998.json": {
@@ -3050,9 +2974,9 @@
       }
     },
     "lei_l8072.json": {
-      "versao": 4,
-      "sha256": "8ef2d6e6b1eb6f14213aa2df9bebb010238a7aec2bd83333846a923e839de65d",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 5,
+      "sha256": "71e76be12fea758512110079a6d884402abcad35eb156fa3bd9b19324756939a",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 13,
       "colecao": "artigos",
       "mudancas": {
@@ -3082,9 +3006,9 @@
       }
     },
     "lei_l8112.json": {
-      "versao": 6,
-      "sha256": "f1d4acd6a30ae7938aa586d4510cf7dfd7059ebd8c30d2e51a6ca8a5088c588a",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 7,
+      "sha256": "8bb7f2f1c1c7e083a8826836f1f83156021d2de464ea26fd0931ee66fe58a997",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 259,
       "colecao": "artigos",
       "mudancas": {
@@ -3097,21 +3021,18 @@
       }
     },
     "lei_l8137.json": {
-      "versao": 5,
-      "sha256": "4a6568d5109d0a6d9aabad953addce403c7af254d355222c2eec5dcf0b9fc8ee",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 6,
+      "sha256": "bfb9ff17047073fc54fe71633bc4574343ef61ed19d879874e7a3c34aa1186e9",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 23,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 2,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "18",
-          "4"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_l8142.json": {
@@ -3145,9 +3066,9 @@
       }
     },
     "lei_l8245.json": {
-      "versao": 6,
-      "sha256": "dfea4c5f686bfe54b6199005873697ab7a2251539e40ad08b1c9e4657496b02e",
-      "gerado_em": "2026-12-14T21:10:14+00:00",
+      "versao": 7,
+      "sha256": "2e668bd078da6794b923c815d0c39e79f883fd42b638a711e842733d5556eb64",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 91,
       "colecao": "artigos",
       "mudancas": {
@@ -3192,9 +3113,9 @@
       }
     },
     "lei_l8629.json": {
-      "versao": 5,
-      "sha256": "bce5b86dba116119a124d5095c6573db51820bd087a9a071b1f71dcee70ba0f4",
-      "gerado_em": "2026-12-14T21:10:14+00:00",
+      "versao": 6,
+      "sha256": "f3beef0757f545e153665ae294e3ddf147ba4dd2d8e4d67a71be66a07a238811",
+      "gerado_em": "2026-12-25T15:50:03+00:00",
       "registros": 36,
       "colecao": "artigos",
       "mudancas": {
@@ -3273,9 +3194,9 @@
       }
     },
     "lei_l8987.json": {
-      "versao": 6,
-      "sha256": "9f3b38cc1b65edde686c49b90f2f150464e3649c975462941a086e7f9358105d",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 7,
+      "sha256": "f01d73a4a3c07f80535558e298a8723294be4e2a61bb2f20fc0c8908dbf8e630",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 52,
       "colecao": "artigos",
       "mudancas": {
@@ -3288,9 +3209,9 @@
       }
     },
     "lei_l8989.json": {
-      "versao": 3,
-      "sha256": "6f56db9d5d7d0631d9e064304c2ddcedcfbb72c4840e288ce69e3b63fb6d86e6",
-      "gerado_em": "2026-10-18T12:50:05+00:00",
+      "versao": 4,
+      "sha256": "405bf7d9627f5b66cc2f1e7242be7150d7959a6987ef7281b1cc589699e9b4c7",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 10,
       "colecao": "artigos",
       "mudancas": {
@@ -3335,27 +3256,18 @@
       }
     },
     "lei_l9249.json": {
-      "versao": 3,
-      "sha256": "936bdf55823c9b5d047cf0fad7f77a30a38c9ebfebf5ebe5afed62c2e47899bf",
-      "gerado_em": "2026-10-18T12:50:05+00:00",
+      "versao": 4,
+      "sha256": "af997e8b6b9c9a39c96d8439d3baa739a0e60e66cbac8795c448567295b1b738",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 37,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 8,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "10",
-          "13",
-          "15",
-          "20",
-          "24",
-          "25",
-          "3",
-          "9"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_l9278.json": {
@@ -3412,20 +3324,18 @@
       }
     },
     "lei_l9296.json": {
-      "versao": 4,
-      "sha256": "71657acc748a6a678a9daf37800af3e6eac8ea6c1900de985cb94f73d482f5be",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 5,
+      "sha256": "3495ee9a8f679e7f7c84bccbee6dc0b437998a2724c09554dd641b2bb677d4d9",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 14,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "8-A"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_l9307.json": {
@@ -3462,20 +3372,18 @@
       }
     },
     "lei_l9430.json": {
-      "versao": 4,
-      "sha256": "ebcdff4174d299955144e59651a514b69c3f1be9de300dbf139d747a3b6d78bd",
-      "gerado_em": "2026-10-18T12:50:05+00:00",
+      "versao": 5,
+      "sha256": "0ca3901ae1c028889ed71ed0fc6a2c4b2563e6f51cb5d58335341aad82adf230",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 103,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "2"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_l9434.json": {
@@ -3494,20 +3402,18 @@
       }
     },
     "lei_l9455.json": {
-      "versao": 4,
-      "sha256": "c45f6725648bfd16479ba7971ace5525ee2ff1ea059cd88f0275565dbd2450a8",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
+      "versao": 5,
+      "sha256": "81888f581d4897a0d4794c8cc48a0fc3d1b872c214ae435983daad799b59de59",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 4,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "1"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_l9478.json": {
@@ -3573,9 +3479,9 @@
       }
     },
     "lei_l9507.json": {
-      "versao": 5,
-      "sha256": "3dacf116b177eded1f0c6ff3795c130421d5211454a3a92fa6a6b393c58f076e",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 6,
+      "sha256": "348937e8636f90b7404eb7ad120fc6cc67e75bd58c9aa7d774138bf85d4c52b9",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 23,
       "colecao": "artigos",
       "mudancas": {
@@ -3588,9 +3494,9 @@
       }
     },
     "lei_l9514.json": {
-      "versao": 6,
-      "sha256": "e27af542047583c28df9a0d0b504c69f6830d224750638af2f11d0de32ab9c5a",
-      "gerado_em": "2026-12-14T21:10:15+00:00",
+      "versao": 7,
+      "sha256": "9a32fa6085074b0757634c00e3016c8bbf2cbd3ca9048ea11261a9a67fb34014",
+      "gerado_em": "2026-12-25T15:50:04+00:00",
       "registros": 53,
       "colecao": "artigos",
       "mudancas": {
@@ -3633,25 +3539,24 @@
       }
     },
     "lei_l9605.json": {
-      "versao": 5,
-      "sha256": "9d56964408f577df600298de0d95db20172988970e1a4527449937e164d777d0",
-      "gerado_em": "2026-10-18T12:49:53+00:00",
-      "registros": 87,
+      "versao": 6,
+      "sha256": "92398d90947e5d9c115e8ac87f142f99b14cc9b7642180baea2f28af3115b2aa",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
+      "registros": 88,
       "colecao": "artigos",
       "mudancas": {
-        "adicionados": 0,
+        "adicionados": 1,
         "removidos": 0,
-        "alterados": 7,
-        "amostra_adicionados": [],
+        "alterados": 4,
+        "amostra_adicionados": [
+          "29-A"
+        ],
         "amostra_removidos": [],
         "amostra_alterados": [
-          "25",
-          "40",
-          "49",
-          "56",
-          "60",
-          "67",
-          "79-A"
+          "29",
+          "30",
+          "31",
+          "32"
         ]
       }
     },
@@ -3686,9 +3591,9 @@
       }
     },
     "lei_l9613.json": {
-      "versao": 5,
-      "sha256": "e1812cf5206d82e7b80d8df4dcb6509cb3e61c97a73d7fd786aa5d3175736728",
-      "gerado_em": "2026-10-18T12:49:54+00:00",
+      "versao": 6,
+      "sha256": "46f8e2cc7e75777962e3625bd783e47f1663874256108372e0cc8206e3ec6f15",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 28,
       "colecao": "artigos",
       "mudancas": {
@@ -3761,9 +3666,9 @@
       }
     },
     "lei_l9784.json": {
-      "versao": 6,
-      "sha256": "f09b7d398b62bce83629b4b4de71e6915f6b5e283e1472ccd4b0590e4e5cff42",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 7,
+      "sha256": "c284eae14e2c8a1a973e7a4d4c0d1d299f99326173ae030fcf23fd6d04fd0966",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 80,
       "colecao": "artigos",
       "mudancas": {
@@ -3823,9 +3728,9 @@
       }
     },
     "lei_l9807.json": {
-      "versao": 5,
-      "sha256": "23eb7c42f814626c3301a803972533a806c5d93ae68633afdb994e25a22f3921",
-      "gerado_em": "2026-10-18T12:49:54+00:00",
+      "versao": 6,
+      "sha256": "4888a1a3c21c46734066587b721b43581a46a6e8d5461f89ac4e063e7ac9c650",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 22,
       "colecao": "artigos",
       "mudancas": {
@@ -3898,9 +3803,9 @@
       }
     },
     "lei_l9986.json": {
-      "versao": 5,
-      "sha256": "5adf1c674542045df4dd45eae704fb1a00220c8cb16868c8c1d238d1ae238421",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 6,
+      "sha256": "be64ab05ffb8a7a9ca21eb75021b68a72201257fd5365bc73a323bf3dfb2b398",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 41,
       "colecao": "artigos",
       "mudancas": {
@@ -3913,9 +3818,9 @@
       }
     },
     "lei_lacp.json": {
-      "versao": 5,
-      "sha256": "c1a02bbfbd2ab8bc4ad083724a67f7961ac1d0a87cad9248b950ae5b5699db3b",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 6,
+      "sha256": "1b7c5c80ea95b58ea743e7d80b2f9e737f7bf4a9347e6e4172fe0463f953a80c",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 23,
       "colecao": "artigos",
       "mudancas": {
@@ -3928,9 +3833,9 @@
       }
     },
     "lei_lai.json": {
-      "versao": 6,
-      "sha256": "af290b9d5a57d3b23f2a8873e768e8ca06177869645a2be2f4477f47b027b773",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 7,
+      "sha256": "9f3272aa82a7d535f12a9d5f60181c1367b805d13828fb1a33e6fc37d1070590",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 49,
       "colecao": "artigos",
       "mudancas": {
@@ -3943,9 +3848,9 @@
       }
     },
     "lei_lbps.json": {
-      "versao": 9,
-      "sha256": "3836e2dbe614904ba38cd316b9c6c7917a73e04a89e232de7fd17f82114e0663",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "88547c30351ba49b14b0c4e51695892bc68841ae9a1f8570929d4b5ac4f99f73",
+      "gerado_em": "2026-12-25T15:50:05+00:00",
       "registros": 177,
       "colecao": "artigos",
       "mudancas": {
@@ -3958,9 +3863,9 @@
       }
     },
     "lei_lc105.json": {
-      "versao": 4,
-      "sha256": "3bae7852ddad24dd3cc75bccf2655a67d56adcf38401114431b19e0cb54551c1",
-      "gerado_em": "2026-10-18T12:49:54+00:00",
+      "versao": 5,
+      "sha256": "3d44f134c0b8a998985176f213bf2d5e49fbbee259370dd22849cffeb017cc41",
+      "gerado_em": "2026-12-25T15:50:10+00:00",
       "registros": 13,
       "colecao": "artigos",
       "mudancas": {
@@ -4003,22 +3908,18 @@
       }
     },
     "lei_lc116.json": {
-      "versao": 3,
-      "sha256": "50dbf24533fa9060f93a576e526e31d22657b7ccb21743ecde89320ff8e5a086",
-      "gerado_em": "2026-10-18T12:50:06+00:00",
+      "versao": 4,
+      "sha256": "7437c46ee0db89a50ef04298dca547f96f10b9557334157fa9129df1be2fdce2",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 12,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 3,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "10",
-          "3",
-          "6"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_lc123.json": {
@@ -4191,69 +4092,48 @@
       }
     },
     "lei_lc87.json": {
-      "versao": 3,
-      "sha256": "d78fd4f0e435c47e43dcdea7410e30a3042265f495d4542762494c0d73407051",
-      "gerado_em": "2026-10-18T12:50:06+00:00",
+      "versao": 4,
+      "sha256": "4e422e59457fc759db14899348c77f18c18fe7564dbae51460cd997dc9cb7ce7",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 40,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 13,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "11",
-          "12",
-          "13",
-          "2",
-          "20",
-          "21",
-          "3",
-          "31",
-          "33",
-          "36"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_lcp.json": {
-      "versao": 5,
-      "sha256": "2073cb33f2ea7f2ab4b842a275d09a4eab096bdfec63be422e8dd0940230d98f",
-      "gerado_em": "2026-10-18T12:49:54+00:00",
+      "versao": 6,
+      "sha256": "f73ba93cfaa4d727892ff502add7c649c9c24c8abe8ce44756b1797626408cef",
+      "gerado_em": "2026-12-25T15:50:11+00:00",
       "registros": 72,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 5,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "20",
-          "21",
-          "39",
-          "46",
-          "50"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_ld.json": {
-      "versao": 9,
-      "sha256": "16a0275c04b9a3f89eb78f16e520a2f6bb237eddd25063003c50422a3f8005cb",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "c41caa35e316667349e969678b0a4fe2f7107b65536f8b21a0affa56a87397e4",
+      "gerado_em": "2026-12-25T15:50:05+00:00",
       "registros": 99,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 3,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "63",
-          "63-C",
-          "64"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_ldb.json": {
@@ -4272,29 +4152,24 @@
       }
     },
     "lei_lef.json": {
-      "versao": 3,
-      "sha256": "2b2bd5b4adda1aa1a6cf44f05d7310a71be4402e649ce84d0d63976062d3eae0",
-      "gerado_em": "2026-10-18T12:50:06+00:00",
+      "versao": 4,
+      "sha256": "e042d958f0c588109ee9d1959c7a1ba4a3c29b3858c9d9113d96835ebc74ba08",
+      "gerado_em": "2026-12-25T15:50:15+00:00",
       "registros": 42,
       "colecao": "artigos",
       "mudancas": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 4,
+        "alterados": 0,
         "amostra_adicionados": [],
         "amostra_removidos": [],
-        "amostra_alterados": [
-          "15",
-          "16",
-          "7",
-          "9"
-        ]
+        "amostra_alterados": []
       }
     },
     "lei_lep.json": {
-      "versao": 9,
-      "sha256": "037fed176061f2a926805ac4d890d7471b3440a1881ee357d07106eb714939a1",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "7b146fe911083e93de3a199d905ee73424c9958cc0c7e7f2ac6156e60da2abfe",
+      "gerado_em": "2026-12-25T15:50:05+00:00",
       "registros": 219,
       "colecao": "artigos",
       "mudancas": {
@@ -4307,9 +4182,9 @@
       }
     },
     "lei_lgpd.json": {
-      "versao": 9,
-      "sha256": "a0650e8ec446201d702bfcd2266671c424a1643f68ebb43cd05397bb51b37ad1",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "4bf2567600aac5864fec04fc1b2e2a4c5d240a4c899c33aa74dd539798de85c8",
+      "gerado_em": "2026-12-25T15:50:05+00:00",
       "registros": 79,
       "colecao": "artigos",
       "mudancas": {
@@ -4337,9 +4212,9 @@
       }
     },
     "lei_lia.json": {
-      "versao": 6,
-      "sha256": "062a67f2a74ad9831db5bb69def664af1107cb3064462f689216bbfe6abc0b13",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 7,
+      "sha256": "f17f4e65ca4c937eaa06bff36f844cbafebc2b26b05438953932aba748282551",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 35,
       "colecao": "artigos",
       "mudancas": {
@@ -4352,9 +4227,9 @@
       }
     },
     "lei_lindb.json": {
-      "versao": 8,
-      "sha256": "3b726074d529421178402d4871c682a19ff5857ba8cd91c7ead48bf640b83306",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 9,
+      "sha256": "250266ff35530e33bd2d0a4fc86e17dadd47387663c041eb45c14d0320a4c211",
+      "gerado_em": "2026-12-25T15:50:05+00:00",
       "registros": 30,
       "colecao": "artigos",
       "mudancas": {
@@ -4382,9 +4257,9 @@
       }
     },
     "lei_llc.json": {
-      "versao": 9,
-      "sha256": "b99c96ddaf6ab75024faa4798917dd2a227c02a7947765c762fee4be3cc24322",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "9c30a343784e230e8a6d9224f6dce94c226583745e6b942578c298ceb1a8a623",
+      "gerado_em": "2026-12-25T15:50:06+00:00",
       "registros": 196,
       "colecao": "artigos",
       "mudancas": {
@@ -4412,9 +4287,9 @@
       }
     },
     "lei_lmp.json": {
-      "versao": 9,
-      "sha256": "96fbfe011b4b19612a9529f333e01e7a0e1b827f05a863b3efa2197d1a3a668d",
-      "gerado_em": "2026-12-14T21:10:02+00:00",
+      "versao": 10,
+      "sha256": "2d8fb32a57919f81efc713b54bd5fa897916bf819575d6097b6ab9b42a22501b",
+      "gerado_em": "2026-12-25T15:50:06+00:00",
       "registros": 57,
       "colecao": "artigos",
       "mudancas": {
@@ -4427,9 +4302,9 @@
       }
     },
     "lei_lms.json": {
-      "versao": 5,
-      "sha256": "44a7686c6bb8f61c4aae5fe32e258c276c4e8cf55e99548f53dabc4e0fe787e3",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 6,
+      "sha256": "18ead27ea41c414d6f1976efb391bc98d801d8d6c5a53284d303cc1b49b1269f",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 29,
       "colecao": "artigos",
       "mudancas": {
@@ -4472,9 +4347,9 @@
       }
     },
     "lei_lrf.json": {
-      "versao": 6,
-      "sha256": "b0e443ff32a6a201d85cbde68447b9c0b295eb8fe3d2bb97e0a8e7dd7e8d0ed8",
-      "gerado_em": "2026-12-14T21:10:12+00:00",
+      "versao": 7,
+      "sha256": "5a2964e91f2bed2c5ca3ae409af9b36ed0ff22a038883d29dcfa2d3e053e6056",
+      "gerado_em": "2026-12-25T15:49:57+00:00",
       "registros": 83,
       "colecao": "artigos",
       "mudancas": {
@@ -4484,7 +4359,7 @@
         "amostra_adicionados": [],
         "amostra_removidos": [],
         "amostra_alterados": [
-          "17"
+          "25"
         ]
       }
     },

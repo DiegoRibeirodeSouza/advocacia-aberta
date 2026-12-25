@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_eca.json",
       "colecao": "artigos",
-      "sha256": "447681f033066b4f08921f4c9c9aa1d7df96bc95559e4daccff763e03112c42c",
+      "sha256": "54c3a83600be4943ee9039a0ea1812a05fa32f60e3f4200c5edbc1d2ee5d7f31",
       "total_registros": 329,
-      "gerado_em": "2026-12-14T21:10:02+00:00"
+      "gerado_em": "2026-12-25T15:50:05+00:00"
     },
     "relacao": {
       "chave": "numero",

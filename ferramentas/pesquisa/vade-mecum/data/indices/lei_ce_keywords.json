@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_ce.json",
       "colecao": "artigos",
-      "sha256": "11d2ffe00c47471477f690a54b705cd5eea7bcfa8c3c5db419a0ed8f3924ab27",
+      "sha256": "c7ab719d8189858699e12dcdc48cb712588fb4822593291a8cd346cd0bf6c050",
       "total_registros": 387,
-      "gerado_em": "2026-12-14T21:10:00+00:00"
+      "gerado_em": "2026-12-25T15:50:02+00:00"
     },
     "relacao": {
       "chave": "numero",

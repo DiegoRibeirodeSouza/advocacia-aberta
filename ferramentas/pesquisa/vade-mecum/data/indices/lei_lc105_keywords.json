@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_lc105.json",
       "colecao": "artigos",
-      "sha256": "3bae7852ddad24dd3cc75bccf2655a67d56adcf38401114431b19e0cb54551c1",
+      "sha256": "3d44f134c0b8a998985176f213bf2d5e49fbbee259370dd22849cffeb017cc41",
       "total_registros": 13,
-      "gerado_em": "2026-10-18T12:49:54+00:00"
+      "gerado_em": "2026-12-25T15:50:10+00:00"
     },
     "relacao": {
       "chave": "numero",

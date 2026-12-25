@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l9296.json",
       "colecao": "artigos",
-      "sha256": "71657acc748a6a678a9daf37800af3e6eac8ea6c1900de985cb94f73d482f5be",
+      "sha256": "3495ee9a8f679e7f7c84bccbee6dc0b437998a2724c09554dd641b2bb677d4d9",
       "total_registros": 14,
-      "gerado_em": "2026-10-18T12:49:53+00:00"
+      "gerado_em": "2026-12-25T15:50:10+00:00"
     },
     "relacao": {
       "chave": "numero",

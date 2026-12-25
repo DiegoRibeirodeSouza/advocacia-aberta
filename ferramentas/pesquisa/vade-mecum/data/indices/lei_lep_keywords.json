@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_lep.json",
       "colecao": "artigos",
-      "sha256": "037fed176061f2a926805ac4d890d7471b3440a1881ee357d07106eb714939a1",
+      "sha256": "7b146fe911083e93de3a199d905ee73424c9958cc0c7e7f2ac6156e60da2abfe",
       "total_registros": 219,
-      "gerado_em": "2026-12-14T21:10:02+00:00"
+      "gerado_em": "2026-12-25T15:50:05+00:00"
     },
     "relacao": {
       "chave": "numero",

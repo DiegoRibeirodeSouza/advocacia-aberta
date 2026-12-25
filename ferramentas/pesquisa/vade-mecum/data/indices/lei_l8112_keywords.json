@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l8112.json",
       "colecao": "artigos",
-      "sha256": "f1d4acd6a30ae7938aa586d4510cf7dfd7059ebd8c30d2e51a6ca8a5088c588a",
+      "sha256": "8bb7f2f1c1c7e083a8826836f1f83156021d2de464ea26fd0931ee66fe58a997",
       "total_registros": 259,
-      "gerado_em": "2026-12-14T21:10:12+00:00"
+      "gerado_em": "2026-12-25T15:49:57+00:00"
     },
     "relacao": {
       "chave": "numero",

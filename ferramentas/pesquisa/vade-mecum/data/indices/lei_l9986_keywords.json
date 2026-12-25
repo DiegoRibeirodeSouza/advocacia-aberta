@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l9986.json",
       "colecao": "artigos",
-      "sha256": "5adf1c674542045df4dd45eae704fb1a00220c8cb16868c8c1d238d1ae238421",
+      "sha256": "be64ab05ffb8a7a9ca21eb75021b68a72201257fd5365bc73a323bf3dfb2b398",
       "total_registros": 41,
-      "gerado_em": "2026-12-14T21:10:12+00:00"
+      "gerado_em": "2026-12-25T15:49:57+00:00"
     },
     "relacao": {
       "chave": "numero",

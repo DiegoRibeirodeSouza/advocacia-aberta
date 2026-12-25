@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l12850.json",
       "colecao": "artigos",
-      "sha256": "9e3d0af5fae42d2dfec088aafa8e67addf008fd2c03cef997c43443b835a9547",
+      "sha256": "3148ca5b36f842b220d38e6473b974d1b58192af16537bb5ccfe1f9824b31d51",
       "total_registros": 36,
-      "gerado_em": "2026-10-18T12:49:53+00:00"
+      "gerado_em": "2026-12-25T15:50:10+00:00"
     },
     "relacao": {
       "chave": "numero",

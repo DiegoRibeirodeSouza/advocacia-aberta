@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l9514.json",
       "colecao": "artigos",
-      "sha256": "e27af542047583c28df9a0d0b504c69f6830d224750638af2f11d0de32ab9c5a",
+      "sha256": "9a32fa6085074b0757634c00e3016c8bbf2cbd3ca9048ea11261a9a67fb34014",
       "total_registros": 53,
-      "gerado_em": "2026-12-14T21:10:15+00:00"
+      "gerado_em": "2026-12-25T15:50:04+00:00"
     },
     "relacao": {
       "chave": "numero",

@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_lgpd.json",
       "colecao": "artigos",
-      "sha256": "a0650e8ec446201d702bfcd2266671c424a1643f68ebb43cd05397bb51b37ad1",
+      "sha256": "4bf2567600aac5864fec04fc1b2e2a4c5d240a4c899c33aa74dd539798de85c8",
       "total_registros": 79,
-      "gerado_em": "2026-12-14T21:10:02+00:00"
+      "gerado_em": "2026-12-25T15:50:05+00:00"
     },
     "relacao": {
       "chave": "numero",

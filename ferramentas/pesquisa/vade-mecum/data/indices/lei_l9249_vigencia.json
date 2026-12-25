@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l9249.json",
       "colecao": "artigos",
-      "sha256": "936bdf55823c9b5d047cf0fad7f77a30a38c9ebfebf5ebe5afed62c2e47899bf",
+      "sha256": "af997e8b6b9c9a39c96d8439d3baa739a0e60e66cbac8795c448567295b1b738",
       "total_registros": 37,
-      "gerado_em": "2026-10-18T12:50:05+00:00"
+      "gerado_em": "2026-12-25T15:50:15+00:00"
     },
     "relacao": {
       "chave": "numero",

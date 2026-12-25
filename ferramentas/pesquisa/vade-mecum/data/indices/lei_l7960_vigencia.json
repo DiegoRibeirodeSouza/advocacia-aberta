@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l7960.json",
       "colecao": "artigos",
-      "sha256": "643c831ed74e28acf03501b99a155812dca54a22eecfab967c8282dc7da174b7",
+      "sha256": "40b64219d2dd7c1716e4d69a4ed92ac1ff6436e1a298f0fa9d5185c98c3c0a5e",
       "total_registros": 7,
-      "gerado_em": "2026-10-18T12:49:53+00:00"
+      "gerado_em": "2026-12-25T15:50:10+00:00"
     },
     "relacao": {
       "chave": "numero",

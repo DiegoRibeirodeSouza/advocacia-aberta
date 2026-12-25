@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_lc87.json",
       "colecao": "artigos",
-      "sha256": "d78fd4f0e435c47e43dcdea7410e30a3042265f495d4542762494c0d73407051",
+      "sha256": "4e422e59457fc759db14899348c77f18c18fe7564dbae51460cd997dc9cb7ce7",
       "total_registros": 40,
-      "gerado_em": "2026-10-18T12:50:06+00:00"
+      "gerado_em": "2026-12-25T15:50:15+00:00"
     },
     "relacao": {
       "chave": "numero",

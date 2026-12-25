@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l14129.json",
       "colecao": "artigos",
-      "sha256": "3fc6ad1b30a093071c326ea5d4c7d851cb34f667b56999991bed83f72288c1e2",
+      "sha256": "04e670fe3a4e9316a138337b61183ae2d0e7880ac0c544a9cfd3759c355ae40c",
       "total_registros": 55,
-      "gerado_em": "2026-12-14T21:10:12+00:00"
+      "gerado_em": "2026-12-25T15:49:57+00:00"
     },
     "relacao": {
       "chave": "numero",

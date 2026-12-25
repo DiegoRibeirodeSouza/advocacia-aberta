@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_d70235.json",
       "colecao": "artigos",
-      "sha256": "716baafdee108974508321db84b3c9ea68821192c5e809a4fb6ee615452fccf4",
+      "sha256": "2b6db884b25ec9da328b87b2a7e1b7048522cc9a34a0d58a0b27438c2eb9ee7e",
       "total_registros": 75,
-      "gerado_em": "2026-10-18T12:50:03+00:00"
+      "gerado_em": "2026-12-25T15:50:14+00:00"
     },
     "relacao": {
       "chave": "numero",
