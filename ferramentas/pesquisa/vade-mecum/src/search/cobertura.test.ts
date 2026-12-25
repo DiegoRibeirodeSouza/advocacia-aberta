@@ -329,7 +329,7 @@ describe("cobertura declarada pelo motor", () => {
     const legislacoes = listarLegislacaoDisponivel();
     expect(legislacoes).toHaveLength(277);
     expect(legislacoes.reduce((total, item) => total + item.registros, 0)).toBe(
-      23105,
+      23106,
     );
     for (const item of legislacoes) {
       expect(item.registros).toBeGreaterThan(0);
@@ -345,7 +345,7 @@ describe("cobertura declarada pelo motor", () => {
     });
     expect(TOTAL_TESES_STJ).toBe(3526);
     expect(TOTAL_EDICOES_JT).toBe(284);
-    expect(TOTAL_TEMAS_STJ).toBe(1497);
+    expect(TOTAL_TEMAS_STJ).toBe(1513);
     expect(TOTAL_TEMAS_RG_STF).toBe(1507);
     expect(TOTAL_INFORMATIVOS_STF).toBe(11669);
     expect(TOTAL_EDICOES_INFORMATIVO).toBe(1229);
