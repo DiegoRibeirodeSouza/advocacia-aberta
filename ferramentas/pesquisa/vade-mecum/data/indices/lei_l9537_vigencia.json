@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l9537.json",
       "colecao": "artigos",
-      "sha256": "d9e2930219b9c2e29442e269ae030491d6474070699eee6c049b1f23b0a70da0",
+      "sha256": "4b996626ab5419b55c04bdab61c2e8451510cdcfd2eedca8d71c816218acb8a6",
       "total_registros": 47,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-12-14T21:10:17+00:00"
     },
     "relacao": {
       "chave": "numero",

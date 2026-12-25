@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_ejuv.json",
       "colecao": "artigos",
-      "sha256": "a5b3f59de3686ea6bd25389e080f5b256e3ee069cea9a959d82ae7528e55cd0e",
+      "sha256": "5c5faa9c217b6f9d0de6412b83538ec9ba29d5d790421d612ac44974808ebb22",
       "total_registros": 48,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-11-12T19:41:43+00:00"
     },
     "relacao": {
       "chave": "numero",

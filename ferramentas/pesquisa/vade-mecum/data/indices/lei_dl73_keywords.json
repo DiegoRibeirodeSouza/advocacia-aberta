@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_dl73.json",
       "colecao": "artigos",
-      "sha256": "89d9c471ce7a6d53901a498448862aa1d2c9b07d54c325b35e51ac92c5bcff96",
+      "sha256": "94f82baa6cdf4dabd356156191050d63df64ecf84e6e0f0ae357d12e6e5567c6",
       "total_registros": 159,
-      "gerado_em": "2026-09-14T13:56:04+00:00"
+      "gerado_em": "2026-11-23T21:53:26+00:00"
     },
     "relacao": {
       "chave": "numero",

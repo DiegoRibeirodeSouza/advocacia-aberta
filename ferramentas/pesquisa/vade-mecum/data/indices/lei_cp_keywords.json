@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_cp.json",
       "colecao": "artigos",
-      "sha256": "7bb58fc441e80da4c33e11e5c32e8f64cd947890b0c7520ec8835337f6880fef",
+      "sha256": "e7652478667233c9d2ad355a00e2bd62fec1c8034eebb60588942464eee923ef",
       "total_registros": 432,
-      "gerado_em": "2026-09-14T13:55:50+00:00"
+      "gerado_em": "2026-12-14T21:10:01+00:00"
     },
     "relacao": {
       "chave": "numero",

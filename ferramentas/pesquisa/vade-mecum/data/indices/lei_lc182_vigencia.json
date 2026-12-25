@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_lc182.json",
       "colecao": "artigos",
-      "sha256": "afbd9251589053079179f9acb61b6b4868eb3588e9f40794c91b4c3d339b0c06",
+      "sha256": "45d52499cf6fb55f276fcfd3878b40b2cb972900211ad9aa95caee4d64d62228",
       "total_registros": 19,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-11-12T19:41:38+00:00"
     },
     "relacao": {
       "chave": "numero",

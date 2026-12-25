@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_lc109.json",
       "colecao": "artigos",
-      "sha256": "dd5f156a24a874259508a4c36e052c252568a5d2f5eefb039b7820514744b1b6",
+      "sha256": "9d96579afb21329c7bdfb27b7561bd362dc1a95ab84d83a39dbc5bf05398b00e",
       "total_registros": 79,
-      "gerado_em": "2026-08-21T22:36:33+00:00"
+      "gerado_em": "2026-12-14T21:10:16+00:00"
     },
     "relacao": {
       "chave": "numero",

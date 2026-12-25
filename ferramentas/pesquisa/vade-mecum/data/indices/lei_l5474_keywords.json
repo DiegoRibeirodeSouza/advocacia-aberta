@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l5474.json",
       "colecao": "artigos",
-      "sha256": "12a5c217e7288931379730b3b516ee450eecb13f11402af61e8a3321674a26d0",
+      "sha256": "746962c7f2d4bfcac44bebca882424b1bf7a454014283488481f86061eda948e",
       "total_registros": 28,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-11-12T19:41:37+00:00"
     },
     "relacao": {
       "chave": "numero",

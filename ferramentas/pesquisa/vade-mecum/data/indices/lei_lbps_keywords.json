@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_lbps.json",
       "colecao": "artigos",
-      "sha256": "a6f1538c0ecf1cd936c41a3678fbbe757a2df2c48fac4bbcfb5738ecc0100ac8",
+      "sha256": "3836e2dbe614904ba38cd316b9c6c7917a73e04a89e232de7fd17f82114e0663",
       "total_registros": 177,
-      "gerado_em": "2026-09-14T13:55:51+00:00"
+      "gerado_em": "2026-12-14T21:10:02+00:00"
     },
     "relacao": {
       "chave": "numero",

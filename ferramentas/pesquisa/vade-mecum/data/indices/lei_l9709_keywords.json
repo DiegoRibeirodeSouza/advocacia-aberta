@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l9709.json",
       "colecao": "artigos",
-      "sha256": "c27956f83b16df0422dd6f28a8ec491b64cab7190d119c2a9e9d8917452070fe",
+      "sha256": "3765daef6b0cc40c84406eca8ae71bf9e70931a3a71a61f27a2e3ef67cd39f80",
       "total_registros": 15,
-      "gerado_em": "2026-09-14T13:56:07+00:00"
+      "gerado_em": "2026-11-12T19:41:39+00:00"
     },
     "relacao": {
       "chave": "numero",

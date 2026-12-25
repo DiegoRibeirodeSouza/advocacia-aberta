@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_epc.json",
       "colecao": "artigos",
-      "sha256": "ff86e21cc0336d4afa25831bfca3bfdad78c97c58060d4549aae9cd5aab6257b",
+      "sha256": "a3f6f7353187c0636ad0dbccad92674977a9556c5518b674be0ad9a9273ca631",
       "total_registros": 15,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-11-12T19:41:43+00:00"
     },
     "relacao": {
       "chave": "numero",

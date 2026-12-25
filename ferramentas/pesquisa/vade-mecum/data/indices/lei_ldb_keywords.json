@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_ldb.json",
       "colecao": "artigos",
-      "sha256": "ae89f90eaf58f30f8eb56f2e1e4ca5cc40cdf347966fdf638e5553ec635003b2",
+      "sha256": "55a5f453cabd6d0f4b921c4a9287043bc7ac0d14e5c78719005330488f5b2fe2",
       "total_registros": 121,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-12-14T21:10:17+00:00"
     },
     "relacao": {
       "chave": "numero",

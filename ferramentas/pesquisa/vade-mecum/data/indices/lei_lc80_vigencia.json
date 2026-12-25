@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_lc80.json",
       "colecao": "artigos",
-      "sha256": "c24fabc5badaa8dfbb1c35e6d76063ba1c4314b4d80a0de9c4e2d7a008f32885",
+      "sha256": "1ea9db85fbeb010cd5ad543daa90ff316399ecd3473e599053968a3208fc4d32",
       "total_registros": 163,
-      "gerado_em": "2026-09-14T13:56:07+00:00"
+      "gerado_em": "2026-11-12T19:41:39+00:00"
     },
     "relacao": {
       "chave": "numero",

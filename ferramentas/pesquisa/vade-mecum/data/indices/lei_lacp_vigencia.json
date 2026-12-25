@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_lacp.json",
       "colecao": "artigos",
-      "sha256": "713041c0f7d3105f5009693ee3d79303577bed39d1e6b09e95aa6d86e62edb65",
+      "sha256": "c1a02bbfbd2ab8bc4ad083724a67f7961ac1d0a87cad9248b950ae5b5699db3b",
       "total_registros": 23,
-      "gerado_em": "2026-08-21T22:36:29+00:00"
+      "gerado_em": "2026-12-14T21:10:12+00:00"
     },
     "relacao": {
       "chave": "numero",

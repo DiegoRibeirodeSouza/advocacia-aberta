@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_emil.json",
       "colecao": "artigos",
-      "sha256": "53419cc6fa09c60eac1550a4eb83fda5ff81e45ab86a4ba97c8b15283ab84303",
+      "sha256": "7ad614866e42a469b3cb3172d9e7ed89d6d9ee3d29e3a326b086b35f483bf82f",
       "total_registros": 166,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-11-12T19:41:43+00:00"
     },
     "relacao": {
       "chave": "numero",

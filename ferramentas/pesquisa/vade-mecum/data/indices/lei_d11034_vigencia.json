@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_d11034.json",
       "colecao": "artigos",
-      "sha256": "1c27f11eed0836992bd21820ef00a99b842c137af58c171f14e355b7c08e7945",
+      "sha256": "46f4d469518de0b16a01bf6431d985700e5eb80195a0f9193387a0fbea2a464d",
       "total_registros": 18,
-      "gerado_em": "2026-09-14T13:56:04+00:00"
+      "gerado_em": "2026-11-23T21:53:26+00:00"
     },
     "relacao": {
       "chave": "numero",

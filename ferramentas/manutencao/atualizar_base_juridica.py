@@ -282,6 +282,44 @@ def tem_ancestral_riscado(no: Elemento) -> bool:
     return False
 
 
+def paragrafo_riscado(no: Elemento) -> bool:
+    """Parágrafo que a página exibe inteiramente riscado (redação anterior).
+
+    O Planalto marca a redação anterior de duas formas: riscando um ancestral
+    do parágrafo (``<p style="text-decoration: line-through">``) ou, com muito
+    mais frequência, abrindo o ``<strike>`` dentro do próprio ``<p>``, depois da
+    âncora (``<p><font><a name="art26§2"></a><strike>§ 2º ...</strike>``, Lei
+    9.514). A segunda forma escapava à checagem por ancestrais, e a redação
+    revogada entrava no artigo como texto comum, antes da vigente (BASE-050).
+
+    Vale riscado quando **todo** o texto visível do parágrafo está dentro de
+    uma marca de riscado. Parágrafo parcialmente riscado — texto riscado seguido
+    de "(Revogado pela Lei ...)" ou "(Vide ADIN ...)" fora da marca — não conta:
+    a anotação é informação da fonte sobre aquele dispositivo e fica preservada
+    junto dele.
+    """
+    if tem_ancestral_riscado(no):
+        return True
+    total = riscados = 0
+
+    def visitar(item: Elemento | str, dentro: bool) -> None:
+        nonlocal total, riscados
+        if isinstance(item, str):
+            if item.replace("\xa0", " ").strip():
+                total += 1
+                riscados += dentro
+            return
+        if item.tag in {"script", "style", "noscript"}:
+            return
+        estilo = item.atributos.get("style", "").lower()
+        dentro = dentro or item.tag in {"s", "strike", "del"} or "line-through" in estilo
+        for filho in item.filhos:
+            visitar(filho, dentro)
+
+    visitar(no, False)
+    return total > 0 and riscados == total
+
+
 def ler_cabecalhos(path: Path) -> dict[str, str]:
     texto = path.read_text(encoding="latin-1", errors="replace")
     blocos = re.split(r"\r?\n\r?\n", texto.strip())
@@ -788,8 +826,9 @@ def transformar_legislacao(
                 # Redação pontilhada ("Art. 155. ....."): citação parcial de
                 # dispositivo de outra norma alterada; não é artigo desta lei.
                 continue
+            ativo = not paragrafo_riscado(paragrafo)
             if (
-                not tem_ancestral_riscado(paragrafo)
+                ativo
                 and rotulo_inicial_em_link(paragrafo)
                 and not re.match(r"^\(?\s*VETADO", resto, re.IGNORECASE)
             ):
@@ -809,6 +848,13 @@ def transformar_legislacao(
                     break
                 if re.match(r"^(T[ÍI]TULO|CAP[ÍI]TULO|SEC?ÇÃO)\s+", proximo, re.I):
                     break
+                if ativo and paragrafo_riscado(seguinte):
+                    # Redação anterior, riscada na fonte, de um dispositivo que
+                    # tem a vigente logo abaixo: fica de fora, para o artigo
+                    # trazer uma única redação por dispositivo (BASE-050). Um
+                    # artigo inteiro riscado (revogado, sem substituto) segue
+                    # retido com os seus parágrafos, como antes.
+                    continue
                 if proximo and not proximo.lower().startswith(("voltar", "presidência da república")):
                     blocos.append(proximo)
             texto_artigo = "\n\n".join(blocos)
@@ -830,7 +876,6 @@ def transformar_legislacao(
                     "section_name": secao_nome,
                 },
             }
-            ativo = not tem_ancestral_riscado(paragrafo)
             anterior = ocorrencias.get(numero)
             # Em lei compilada o Planalto mostra a redação anterior e, logo abaixo,
             # a vigente. Quando a anterior não vem riscada, as duas ocorrências são
@@ -1419,10 +1464,35 @@ def ler_xlsx(path: Path, planilha: str = "xl/worksheets/sheet1.xml") -> Iterator
 def transformar_temas(
     config: dict[str, Any], bruto: Path, publicados: Path, candidatos: Path
 ) -> list[Path]:
-    temas_csv = [item for item in ler_csv(bruto / "temas.csv") if item["tipoPrecedente"] == "Tema"]
+    linhas_csv = ler_csv(bruto / "temas.csv")
+    temas_csv = [item for item in linhas_csv if item["tipoPrecedente"] == "Tema"]
+    # A fonte publica linhas com tipoPrecedente VAZIO (BASE-054): temas com
+    # acórdão recém-publicado e, desde out/2026, os precedentes de relevância da
+    # questão de direito federal, que seguem a numeração dos temas. Descartá-las
+    # tiraria da base precedente vigente na fonte. Entram quando trazem número de
+    # tema que nenhuma linha tipada "Tema" ocupa; a lacuna fica declarada no
+    # registro (tipoAusenteNaFonte) e em _meta.semTipoNaFonte. Linha de outro
+    # tipo (Controvérsia, IAC, PUIL, SIRDR) segue fora.
+    numeros_tipados = {limpar_csv(item["numeroPrecedente"]) for item in temas_csv}
+    sem_tipo: dict[str, str] = {}
+    for item in linhas_csv:
+        numero_bruto = limpar_csv(item["numeroPrecedente"])
+        if (
+            limpar_csv(item["tipoPrecedente"])
+            or not numero_bruto.isdigit()
+            or numero_bruto in numeros_tipados
+            or numero_bruto in sem_tipo
+        ):
+            continue
+        sem_tipo[numero_bruto] = item["sequencialPrecedente"]
+        temas_csv.append(item)
+    sequenciais_sem_tipo = set(sem_tipo.values())
     processos_por_sequencial: dict[str, list[dict[str, str]]] = defaultdict(list)
     for processo in ler_csv(bruto / "processos.csv"):
-        if processo["tipoPrecedente"] == "Tema":
+        if processo["tipoPrecedente"] == "Tema" or (
+            not limpar_csv(processo["tipoPrecedente"])
+            and processo["sequencialPrecedente"] in sequenciais_sem_tipo
+        ):
             processos_por_sequencial[processo["sequencialPrecedente"]].append(processo)
     atual = carregar_json(publicados / config["destino"])
     anteriores = atual.get("temas", {})
@@ -1433,6 +1503,7 @@ def transformar_temas(
         "S3": "Terceira Seção",
     }
     temas: dict[str, Any] = {}
+    tipo_conhecido: list[str] = []
     for linha in temas_csv:
         numero_texto = limpar_csv(linha["numeroPrecedente"])
         if not numero_texto.isdigit():
@@ -1491,9 +1562,19 @@ def transformar_temas(
         }
         if anterior.get("keywordsLLM"):
             registro["keywordsLLM"] = anterior["keywordsLLM"]
+        if chave in sem_tipo and not limpar_csv(linha["tipoPrecedente"]):
+            if anterior and not anterior.get("tipoAusenteNaFonte"):
+                # Já publicado a partir de linha tipada "Tema": o tipo é
+                # conhecido de snapshot oficial anterior; só o _meta registra
+                # que a fonte deixou de informá-lo.
+                tipo_conhecido.append(chave)
+            else:
+                registro["tipoAusenteNaFonte"] = True
         temas[chave] = registro
     if not temas:
         raise ValueError("nenhum Tema reconhecido nos CSVs do STJ")
+    temas = dict(sorted(temas.items(), key=lambda par: int(par[0])))
+    numeros_sem_tipo = sorted((chave for chave in temas if temas[chave].get("tipoAusenteNaFonte")), key=int)
     metadados_path = bruto / "metadados.json"
     metadados_sha = sha256(metadados_path) if metadados_path.exists() else None
     objeto = {
@@ -1527,6 +1608,22 @@ def transformar_temas(
                 "collectedAt": agora_utc(),
             },
             "transformacao": "temas_stj_csv_v1",
+            "semQuestaoNaFonte": sorted(
+                (chave for chave, item in temas.items() if not item["questao"]), key=int
+            ),
+            "semTipoNaFonte": {
+                "temas": numeros_sem_tipo,
+                "tipoConhecidoDeSnapshotAnterior": sorted(tipo_conhecido, key=int),
+                "motivo": (
+                    "linha do Temas.csv com a coluna tipoPrecedente vazia; incluída "
+                    "por trazer número de tema não ocupado por linha tipada. Em "
+                    "'temas', a natureza do precedente (repetitivo ou relevância "
+                    "da questão federal) não é informada pela fonte: leia o campo "
+                    "situacao e confira a página oficial. Em "
+                    "'tipoConhecidoDeSnapshotAnterior', o registro já fora "
+                    "publicado a partir de linha tipada 'Tema' (BASE-054)."
+                ),
+            },
         },
         "temas": temas,
     }
@@ -2089,6 +2186,16 @@ def validar_objeto(config: dict[str, Any], objeto: dict[str, Any], nome: str) ->
             erros.append(f"{nome}:{identificador}: registro não é objeto")
             continue
         ausentes = [campo for campo in obrigatorios if registro.get(campo) in (None, "", {})]
+        if (
+            familia == "precedentes_qualificados"
+            and "questao" in ausentes
+            and registro.get("teseFirmada")
+        ):
+            # A fonte publica precedente com tese firmada e sem a questão
+            # submetida (reafirmação de jurisprudência e tese negativa, BASE-054):
+            # a lacuna é dela, e a tese basta para identificar o registro. O que
+            # vem sem questão E sem tese continua recusado.
+            ausentes.remove("questao")
         if ausentes:
             erros.append(
                 f"{nome}:{identificador}: campos vazios: {', '.join(ausentes)}"

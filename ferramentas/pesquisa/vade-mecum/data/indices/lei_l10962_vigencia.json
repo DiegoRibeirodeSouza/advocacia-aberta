@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l10962.json",
       "colecao": "artigos",
-      "sha256": "7c1d67fb7a2d51926968f0690de0b47712384d5c0f41ee07bae84bb2b0fa467e",
+      "sha256": "897c99baf52d1f87947fbe02513b33948431870863e6d56a3b52e93bb855e18c",
       "total_registros": 9,
-      "gerado_em": "2026-09-14T13:56:04+00:00"
+      "gerado_em": "2026-11-23T21:53:26+00:00"
     },
     "relacao": {
       "chave": "numero",

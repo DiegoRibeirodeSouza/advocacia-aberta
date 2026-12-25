@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l10820.json",
       "colecao": "artigos",
-      "sha256": "53d0b4a229a93a1e1f22b0acfe98de17e4a058b705ac08ff36a3309723470c9e",
+      "sha256": "d2e8f8dfe2444f9cad6a2219e9e4ee53487d2149eced1129d211ee9d5fed2838",
       "total_registros": 23,
-      "gerado_em": "2026-09-14T13:56:04+00:00"
+      "gerado_em": "2026-11-23T21:53:26+00:00"
     },
     "relacao": {
       "chave": "numero",

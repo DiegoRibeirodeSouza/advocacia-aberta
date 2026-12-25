@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l6385.json",
       "colecao": "artigos",
-      "sha256": "967f3b546b144756c82ada9529a306ea562e806bf0acdb8ff0301d9a2b3e28da",
+      "sha256": "d0ae575854ed46884ad8b4d5b15c5b99d40d57ff137f5f14b5e5c812111d15c4",
       "total_registros": 44,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-11-12T19:41:37+00:00"
     },
     "relacao": {
       "chave": "numero",

@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_lsa.json",
       "colecao": "artigos",
-      "sha256": "78320241f5cbe28c5b2ffec121a3f5a7fa609e06f05e890c2b69138c08ae2553",
+      "sha256": "20b039e17f98ae7631334ea4259c1df5e847bffb50ebed6fb5144b37379b530f",
       "total_registros": 313,
-      "gerado_em": "2026-09-14T13:56:05+00:00"
+      "gerado_em": "2026-11-23T21:53:26+00:00"
     },
     "relacao": {
       "chave": "numero",

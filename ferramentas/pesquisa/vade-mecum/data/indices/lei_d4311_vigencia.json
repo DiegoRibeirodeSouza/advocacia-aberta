@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_d4311.json",
       "colecao": "artigos",
-      "sha256": "7593c54ae42abe53e6a6c2d0eb4d6e4bbb5b09ff4bfdec88d194cb585fed3f93",
+      "sha256": "d1fc9d2b7209fdfa4a82b7a4e7d4dd1b440a3077e015547e4ab0c4d67a4b8760",
       "total_registros": 3,
-      "gerado_em": "2026-09-14T13:56:06+00:00"
+      "gerado_em": "2026-11-12T19:41:39+00:00"
     },
     "relacao": {
       "chave": "numero",

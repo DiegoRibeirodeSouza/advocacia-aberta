@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l12846.json",
       "colecao": "artigos",
-      "sha256": "2ee78d8c07b7e8178cec57f283e01d916b4a08a9e73493a6dc9877aed0c92c2a",
+      "sha256": "137411cfa6aac3fab67e97b92aceb4f687ed602f5381d9d8a7a5d65717371ad0",
       "total_registros": 33,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-11-12T19:41:37+00:00"
     },
     "relacao": {
       "chave": "numero",

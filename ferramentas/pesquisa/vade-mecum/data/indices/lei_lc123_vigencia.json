@@ -23,16 +23,16 @@
     "fonte": {
       "arquivo": "lei_lc123.json",
       "colecao": "artigos",
-      "sha256": "5324283fbf8ce000236107010c5ea78072940b0a52baeea3b3fbccf3893ad73a",
+      "sha256": "43e7a9acf77f2d429d0f4d29d70f06a4f580ff1bd996574af75376e2cbc8ec26",
       "total_registros": 134,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-11-12T19:41:44+00:00"
     },
     "relacao": {
       "chave": "numero",
       "cobertura": "parcial por desenho: só entram os artigos cuja fonte traz anotação de alteração; a ausência significa que o Planalto não anotou mudança, nunca que o dispositivo está vigente",
       "artigos_com_anotacao": 90,
-      "anotacoes": 573,
-      "anotacoes_sem_diploma_nomeado": 139
+      "anotacoes": 531,
+      "anotacoes_sem_diploma_nomeado": 132
     }
   },
   "vigencia": {
@@ -65,7 +65,7 @@
           "tipo": "veto",
           "unidade": "§ 2º",
           "diploma": null,
-          "trecho": "§ 2o",
+          "trecho": "§ 2º",
           "literal": "(VETADO)"
         },
         {
@@ -133,33 +133,11 @@
           "unidade": "inciso I",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "188",
-            "ano": 2021
-          },
-          "trecho": "…eno porte referidas no art. 11 da Lei Complementar nº 147, de 7 de agosto de 2014, para tratar dos aspectos tributários;",
-          "literal": "(Redação dada pela Lei Complementar nº 188, de 2021)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "inciso I",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "214",
             "ano": 2025
           },
           "trecho": "…eno porte referidas no art. 11 da Lei Complementar nº 147, de 7 de agosto de 2014, para tratar dos aspectos tributários;",
           "literal": "(Redação dada pela Lei Complementar nº 214, de 2025)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "inciso III",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…finida pelo Poder Executivo, para tratar do processo de registro e de legalização de empresários e de pessoas jurídicas.",
-          "literal": "(Redação pela Lei Complementar nº 147, de 2014)"
         },
         {
           "tipo": "redacao",
@@ -182,17 +160,6 @@
           },
           "trecho": "…arão seus regimentos internos mediante resolução, observado, quanto ao CGSN, o disposto nos §§ 4º-A e 4º-B deste artigo.",
           "literal": "(Redação dada pela Lei Complementar nº 188, de 2021)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "§ 4º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "188",
-            "ano": 2021
-          },
-          "trecho": "…o das reuniões do CGSN será de 3/4 (três quartos) dos componentes, dos quais um deles será necessariamente o Presidente.",
-          "literal": "(Incluído pela Lei Complementar nº 188, de 2021)"
         },
         {
           "tipo": "redacao",
@@ -232,44 +199,11 @@
           "unidade": "§ 8º",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…Secretaria da Micro e Pequena Empresa da Presidência da República, mediante indicação dos órgãos e entidades vinculados.",
-          "literal": "(Redação pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 8º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "188",
-            "ano": 2021
-          },
-          "trecho": "…deste artigo serão designados pelo Ministro de Estado da Economia, mediante indicação dos órgãos e entidades vinculados.",
-          "literal": "(Redação dada pela Lei Complementar nº 188, de 2021)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 8º",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "214",
             "ano": 2025
           },
           "trecho": "…SN e do CGSIM serão designados pelo Ministro de Estado da Fazenda, mediante indicação dos órgãos e entidades vinculados.",
           "literal": "(Redação dada pela Lei Complementar nº 214, de 2025)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "§ 8º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "188",
-            "ano": 2021
-          },
-          "trecho": "…eendedorismo e Artesanato da Secretaria Especial de Produtividade e Competitividade ou do órgão que vier a substituí-la.",
-          "literal": "(Incluído pela Lei Complementar nº 188, de 2021)"
         },
         {
           "tipo": "redacao",
@@ -653,7 +587,7 @@
           "tipo": "veto",
           "unidade": "§ 5º",
           "diploma": null,
-          "trecho": "§ 5o",
+          "trecho": "§ 5º",
           "literal": "(VETADO)"
         },
         {
@@ -664,7 +598,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 5o (VETADO).",
+          "trecho": "§ 5º (VETADO).",
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -713,7 +647,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 5o O disposto neste artigo não é impeditivo da inscrição fiscal.",
+          "trecho": "§ 5º O disposto neste artigo não é impeditivo da inscrição fiscal.",
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         }
       ]
@@ -745,7 +679,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "Art. 8o Será assegurado aos empresários e pessoas jurídicas:",
+          "trecho": "Art. 8º Será assegurado aos empresários e pessoas jurídicas:",
           "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -811,7 +745,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 1o O sistema de que trata o inciso II do caput deve garantir aos órgãos e entidades integrados:",
+          "trecho": "§ 1º O sistema de que trata o inciso II do caput deve garantir aos órgãos e entidades integrados:",
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -889,7 +823,7 @@
           "tipo": "revogacao",
           "unidade": "§ 3º",
           "diploma": null,
-          "trecho": "§ 3o",
+          "trecho": "§ 3º",
           "literal": "(Revogado)"
         },
         {
@@ -900,7 +834,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 3o (Revogado).",
+          "trecho": "§ 3º (Revogado).",
           "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -929,7 +863,7 @@
           "tipo": "revogacao",
           "unidade": "§ 8º",
           "diploma": null,
-          "trecho": "§ 8o",
+          "trecho": "§ 8º",
           "literal": "(Revogado)"
         },
         {
@@ -940,14 +874,14 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 8o (Revogado).",
+          "trecho": "§ 8º (Revogado).",
           "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
           "tipo": "revogacao",
           "unidade": "§ 9º",
           "diploma": null,
-          "trecho": "§ 9o",
+          "trecho": "§ 9º",
           "literal": "(Revogado)"
         },
         {
@@ -958,7 +892,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 9o (Revogado).",
+          "trecho": "§ 9º (Revogado).",
           "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -1020,24 +954,6 @@
     "12": {
       "situacao": null,
       "eventos": [
-        {
-          "tipo": "veto",
-          "unidade": "parágrafo único",
-          "diploma": null,
-          "trecho": "Parágrafo único.",
-          "literal": "(VETADO)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "parágrafo único",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "155",
-            "ano": 2016
-          },
-          "trecho": "Parágrafo único. (VETADO).",
-          "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
-        },
         {
           "tipo": "veto",
           "unidade": "§ 1º",
@@ -1120,7 +1036,7 @@
           "tipo": "veto",
           "unidade": "§ 4º",
           "diploma": null,
-          "trecho": "§ 4o",
+          "trecho": "§ 4º",
           "literal": "(VETADO)"
         },
         {
@@ -1596,7 +1512,7 @@
           "tipo": "veto",
           "unidade": "§ 3º",
           "diploma": null,
-          "trecho": "§ 3o",
+          "trecho": "§ 3º",
           "literal": "(VETADO)"
         },
         {
@@ -1645,7 +1561,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "…mplementar nº 155, de 2016) Produção de efeito § 1o A. A alíquota efetiva é o resultado de: RBT12xAliq-PD, em que: RBT12",
+          "trecho": "§ 1º A. A alíquota efetiva é o resultado de:",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -1730,17 +1646,6 @@
           "unidade": "§ 2º",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…abelas dos Anexos I a VI desta Lei Complementar devem ser proporcionalizados ao número de meses de atividade no período.",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 2º",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "155",
             "ano": 2016
           },
@@ -1766,7 +1671,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 4o O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes da:",
+          "trecho": "§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes da:",
           "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -1876,7 +1781,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 4o-A. O contribuinte deverá segregar, também, as receitas:",
+          "trecho": "§ 4º-A. O contribuinte deverá segregar, também, as receitas:",
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -1987,7 +1892,7 @@
           "tipo": "revogacao",
           "unidade": "§ 5º",
           "diploma": null,
-          "trecho": "§ 5o-A.",
+          "trecho": "§ 5º-A.",
           "literal": "(Revogado)"
         },
         {
@@ -1998,7 +1903,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 5o-A. (Revogado).",
+          "trecho": "§ 5º-A. (Revogado).",
           "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -2214,17 +2119,6 @@
           "unidade": "§ 5º",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…alguma dessas atividades, houver previsão expressa de tributação na forma dos Anexos IV, V ou VI desta Lei Complementar.",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 5º",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "155",
             "ano": 2016
           },
@@ -2235,7 +2129,7 @@
           "tipo": "revogacao",
           "unidade": "§ 5º",
           "diploma": null,
-          "trecho": "§ 5o-G.",
+          "trecho": "§ 5º-G.",
           "literal": "(Revogado)"
         },
         {
@@ -2246,19 +2140,8 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 5o-G. (Revogado).",
+          "trecho": "§ 5º-G. (Revogado).",
           "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "§ 5º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…lementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo VI desta Lei Complementar:",
-          "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
           "tipo": "redacao",
@@ -2381,17 +2264,6 @@
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
-          "tipo": "inclusao",
-          "unidade": "inciso VI",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…pografia, geologia, geodésia, testes, suporte e análises técnicas e tecnológicas, pesquisa, design, desenho e agronomia;",
-          "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
-        },
-        {
           "tipo": "redacao",
           "unidade": "inciso VI",
           "diploma": {
@@ -2458,17 +2330,6 @@
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
-          "tipo": "inclusao",
-          "unidade": "inciso XII",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…issão regulamentada ou não, desde que não sujeitas à tributação na forma dos Anexos III, IV ou V desta Lei Complementar.",
-          "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
-        },
-        {
           "tipo": "redacao",
           "unidade": "inciso XII",
           "diploma": {
@@ -2505,7 +2366,7 @@
           "tipo": "veto",
           "unidade": "§ 5º",
           "diploma": null,
-          "trecho": "§ 5o-L.",
+          "trecho": "§ 5º-L.",
           "literal": "(VETADO)"
         },
         {
@@ -2516,7 +2377,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "§ 5o-L. (VETADO).",
+          "trecho": "§ 5º-L. (VETADO).",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -2579,33 +2440,11 @@
           "unidade": "§ 13º",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…m comerciais, industriais ou de prestação de serviços na forma dos Anexos I, II, III, IV, V e VI desta Lei Complementar.",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 13º",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "155",
             "ano": 2016
           },
           "trecho": "…s em comerciais, industriais ou de prestação de serviços, na forma dos Anexos I, II, III, IV e V desta Lei Complementar.",
           "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 14º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "… Cofins, à Contribuição para o PIS/Pasep, ao IPI, ao ICMS e ao ISS, constantes dos Anexos I a VI desta Lei Complementar.",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
           "tipo": "redacao",
@@ -2659,33 +2498,11 @@
           "unidade": "§ 16º",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…vistas nos Anexos I a VI desta Lei Complementar, proporcionalmente conforme o caso, acrescidas de 20% (vinte por cento).",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 16º",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "155",
             "ano": 2016
           },
           "trecho": "…tará sujeita às alíquotas máximas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente, conforme o caso.",
           "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 17º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…vistas nos Anexos I a VI desta Lei Complementar, proporcionalmente conforme o caso, acrescidas de 20% (vinte por cento).",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
           "tipo": "redacao",
@@ -2743,17 +2560,6 @@
           "unidade": "§ 24º",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…ró-labore, acrescidos do montante efetivamente recolhido a título de contribuição patronal previdenciária e para o FGTS.",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 24º",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "155",
             "ano": 2016
           },
@@ -2783,17 +2589,6 @@
     "18-A": {
       "situacao": null,
       "eventos": [
-        {
-          "tipo": "redacao",
-          "unidade": "§ 1º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "155",
-            "ano": 2016
-          },
-          "trecho": "…eais), que seja optante pelo Simples Nacional e que não esteja impedido de optar pela sistemática prevista neste artigo.",
-          "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
-        },
         {
           "tipo": "redacao",
           "unidade": "§ 1º",
@@ -3133,7 +2928,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 1o A formalização de MEI não tem caráter eminentemente econômico ou fiscal.",
+          "trecho": "§ 1º A formalização de MEI não tem caráter eminentemente econômico ou fiscal.",
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -3155,18 +2950,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 3o O MEI é modalidade de microempresa.",
-          "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "§ 4º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…EI relativamente ao exercício de profissão ou participação em licitações, em função da sua respectiva natureza jurídica.",
+          "trecho": "§ 3º O MEI é modalidade de microempresa.",
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -3340,7 +3124,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "§ 2o A opção prevista no caput produzirá efeitos somente para o ano-calendário subsequente, salvo deliberação do CGSN.",
+          "trecho": "§ 2º A opção prevista no caput produzirá efeitos somente para o ano-calendário subsequente, salvo deliberação do CGSN.",
           "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -3375,17 +3159,6 @@
           "unidade": "§ 3º",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…valente aos percentuais relativos a esses impostos constantes dos Anexos I a VI desta Lei Complementar, conforme o caso.",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 3º",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "155",
             "ano": 2016
           },
@@ -3409,17 +3182,6 @@
           "unidade": "inciso I",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…ixa de receita bruta a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação;",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "inciso I",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "155",
             "ano": 2016
           },
@@ -3431,33 +3193,11 @@
           "unidade": "inciso II",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…respondente ao percentual de ISS referente à menor alíquota prevista nos Anexos III, IV, V ou VI desta Lei Complementar;",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "inciso II",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "155",
             "ano": 2016
           },
           "trecho": "…microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 2% (dois por cento);",
           "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "inciso V",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…respondente ao percentual de ISS referente à maior alíquota prevista nos Anexos III, IV, V ou VI desta Lei Complementar;",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
           "tipo": "redacao",
@@ -3598,7 +3338,7 @@
           "tipo": "veto",
           "unidade": "§ 2º",
           "diploma": null,
-          "trecho": "§ 2o",
+          "trecho": "§ 2º",
           "literal": "(VETADO)"
         },
         {
@@ -3609,7 +3349,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "§ 2o (VETADO).",
+          "trecho": "§ 2º (VETADO).",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         }
       ]
@@ -3753,17 +3493,6 @@
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
-          "tipo": "inclusao",
-          "unidade": "inciso II",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…- disponibilização por parte da administração tributária estipulante de aplicativo gratuito para uso da empresa optante.",
-          "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
-        },
-        {
           "tipo": "redacao",
           "unidade": "inciso II",
           "diploma": {
@@ -3904,7 +3633,7 @@
           "tipo": "revogacao",
           "unidade": "§ 4º",
           "diploma": null,
-          "trecho": "§ 4o",
+          "trecho": "§ 4º",
           "literal": "(REVOGADO)"
         },
         {
@@ -3966,7 +3695,7 @@
           "tipo": "veto",
           "unidade": "§ 2º",
           "diploma": null,
-          "trecho": "§ 2o",
+          "trecho": "§ 2º",
           "literal": "(VETADO)"
         },
         {
@@ -3977,7 +3706,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "§ 2o (VETADO).",
+          "trecho": "§ 2º (VETADO).",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -3995,7 +3724,7 @@
           "tipo": "veto",
           "unidade": "§ 4º",
           "diploma": null,
-          "trecho": "§ 4o",
+          "trecho": "§ 4º",
           "literal": "(VETADO)"
         },
         {
@@ -4006,7 +3735,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "§ 4o (VETADO).",
+          "trecho": "§ 4º (VETADO).",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         }
       ]
@@ -4254,17 +3983,6 @@
           "unidade": "§ 4º",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "214",
-            "ano": 2025
-          },
-          "trecho": "…ue não tenham sido recolhidos resultantes das informações prestadas nas declarações a que se referem os arts. 25 e 25-B.",
-          "literal": "(Redação dada pela Lei Complementar nº 214, de 2025)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 4º",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "227",
             "ano": 2026
           },
@@ -4377,17 +4095,6 @@
           "unidade": "§ 1º",
           "diploma": {
             "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…mento ou parcelamento do débito e emissão de eventuais certidões negativas ou positivas com efeito de certidão negativa.",
-          "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "§ 1º",
-          "diploma": {
-            "especie": "Lei Complementar",
             "numero": "155",
             "ano": 2016
           },
@@ -4490,7 +4197,7 @@
           "tipo": "revogacao",
           "unidade": "§ 1º",
           "diploma": null,
-          "trecho": "§ 1o",
+          "trecho": "§ 1º",
           "literal": "(Revogado)"
         },
         {
@@ -4501,7 +4208,7 @@
             "numero": "147",
             "ano": 2014
           },
-          "trecho": "§ 1o (Revogado).",
+          "trecho": "§ 1º (Revogado).",
           "literal": "(Redação dada pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -4563,17 +4270,6 @@
             "ano": 2014
           },
           "trecho": "…emplará procedimentos simplificados de habilitação, licenciamento, despacho aduaneiro e câmbio, na forma do regulamento.",
-          "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "parágrafo único",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "147",
-            "ano": 2014
-          },
-          "trecho": "…ção de seguro, câmbio, transporte e armazenagem de mercadorias, objeto da prestação do serviço, na forma do regulamento.",
           "literal": "(Incluído pela Lei Complementar nº 147, de 2014)"
         },
         {
@@ -4654,7 +4350,7 @@
           "tipo": "veto",
           "unidade": "§ 2º",
           "diploma": null,
-          "trecho": "§ 2o",
+          "trecho": "§ 2º",
           "literal": "(VETADO)"
         },
         {
@@ -4788,7 +4484,7 @@
           "tipo": "veto",
           "unidade": "§ 3º",
           "diploma": null,
-          "trecho": "§ 3o",
+          "trecho": "§ 3º",
           "literal": "(VETADO)"
         },
         {
@@ -4799,7 +4495,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "§ 3o (VETADO).",
+          "trecho": "§ 3º (VETADO).",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -4915,7 +4611,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "§ 2o O aporte de capital poderá ser realizado por pessoa física ou por pessoa jurídica, denominadas investidor-anjo.",
+          "trecho": "§ 2º O aporte de capital poderá ser realizado por pessoa física ou por pessoa jurídica, denominadas investidor-anjo.",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -4948,18 +4644,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "§ 4o O investidor-anjo:",
-          "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "inciso I",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "155",
-            "ano": 2016
-          },
-          "trecho": "I - não será considerado sócio nem terá qualquer direito a gerência ou voto na administração da empresa;",
+          "trecho": "§ 4º O investidor-anjo:",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -4982,17 +4667,6 @@
             "ano": 2016
           },
           "trecho": "…ive em recuperação judicial, não se aplicando a ele o art. 50 da Lei no 10.406, de 10 de janeiro de 2002 - Código Civil;",
-          "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "inciso III",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "155",
-            "ano": 2016
-          },
-          "trecho": "III - será remunerado por seus aportes, nos termos do contrato de participação, pelo prazo máximo de cinco anos.",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -5113,7 +4787,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "§ 8o O disposto no § 7o deste artigo não impede a transferência da titularidade do aporte para terceiros.",
+          "trecho": "§ 8º O disposto no § 7o deste artigo não impede a transferência da titularidade do aporte para terceiros.",
           "literal": "(Incluído pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -5451,17 +5125,6 @@
           "literal": "(Redação dada pela Lei Complementar nº 182, de 2021)"
         },
         {
-          "tipo": "inclusao",
-          "unidade": "§ 1º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "167",
-            "ano": 2019
-          },
-          "trecho": "…za incremental, ou, quando relacionados à criação de algo totalmente novo, caracterizam startups de natureza disruptiva.",
-          "literal": "(Incluído pela Lei Complementar nº 167, de 2019)"
-        },
-        {
           "tipo": "revogacao",
           "unidade": "§ 1º",
           "diploma": null,
@@ -5478,17 +5141,6 @@
           },
           "trecho": "§ 1º (Revogado).",
           "literal": "(Redação dada pela Lei Complementar nº 182, de 2021)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "§ 2º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "167",
-            "ano": 2019
-          },
-          "trecho": "…e mediante comercialização experimental provisória, antes de procederem à comercialização plena e à obtenção de receita.",
-          "literal": "(Incluído pela Lei Complementar nº 167, de 2019)"
         },
         {
           "tipo": "revogacao",
@@ -5539,17 +5191,6 @@
             "ano": 2019
           },
           "trecho": "I - qualificação civil, domicílio e CPF;",
-          "literal": "(Incluído pela Lei Complementar nº 167, de 2019)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "inciso II",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "167",
-            "ano": 2019
-          },
-          "trecho": "…mpresarial inovadora e definição da razão social, que deverá conter obrigatoriamente a expressão “Inova Simples (I.S.)”;",
           "literal": "(Incluído pela Lei Complementar nº 167, de 2019)"
         },
         {
@@ -5619,17 +5260,6 @@
           "literal": "(Incluído pela Lei Complementar nº 167, de 2019)"
         },
         {
-          "tipo": "inclusao",
-          "unidade": "§ 7º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "167",
-            "ano": 2019
-          },
-          "trecho": "…zo de o titular providenciar os registros de propriedade intelectual e industrial diretamente, de moto próprio, no INPI.",
-          "literal": "(Incluído pela Lei Complementar nº 167, de 2019)"
-        },
-        {
           "tipo": "redacao",
           "unidade": "§ 7º",
           "diploma": {
@@ -5641,17 +5271,6 @@
           "literal": "(Redação dada pela Lei Complementar nº 182, de 2021)"
         },
         {
-          "tipo": "inclusao",
-          "unidade": "§ 8º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "167",
-            "ano": 2019
-          },
-          "trecho": "…ene desde a recepção dos dados ao processamento sumário das solicitações de marcas e patentes de empresas Inova Simples.",
-          "literal": "(Incluído pela Lei Complementar nº 167, de 2019)"
-        },
-        {
           "tipo": "redacao",
           "unidade": "§ 8º",
           "diploma": {
@@ -5661,17 +5280,6 @@
           },
           "trecho": "…e artigo, que tenham sido depositados por empresas participantes do Inova Simples será realizado em caráter prioritário.",
           "literal": "(Redação dada pela Lei Complementar nº 182, de 2021)"
-        },
-        {
-          "tipo": "inclusao",
-          "unidade": "§ 9º",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "167",
-            "ano": 2019
-          },
-          "trecho": "…a e destinar-se-ão exclusivamente ao custeio do desenvolvimento de projetos de startup de que trata o § 1º deste artigo.",
-          "literal": "(Incluído pela Lei Complementar nº 167, de 2019)"
         },
         {
           "tipo": "revogacao",
@@ -5923,7 +5531,7 @@
           "tipo": "veto",
           "unidade": "§ 3º",
           "diploma": null,
-          "trecho": "§ 3o",
+          "trecho": "§ 3º",
           "literal": "(VETADO)"
         }
       ]
@@ -5947,28 +5555,28 @@
           "tipo": "veto",
           "unidade": "§ 5º",
           "diploma": null,
-          "trecho": "§ 5o",
+          "trecho": "§ 5º",
           "literal": "(VETADO)"
         },
         {
           "tipo": "veto",
           "unidade": "§ 6º",
           "diploma": null,
-          "trecho": "§ 6o",
+          "trecho": "§ 6º",
           "literal": "(VETADO)"
         },
         {
           "tipo": "veto",
           "unidade": "§ 7º",
           "diploma": null,
-          "trecho": "§ 7o",
+          "trecho": "§ 7º",
           "literal": "(VETADO)"
         },
         {
           "tipo": "veto",
           "unidade": "§ 8º",
           "diploma": null,
-          "trecho": "§ 8o",
+          "trecho": "§ 8º",
           "literal": "(VETADO)"
         }
       ]
@@ -6071,21 +5679,14 @@
       "situacao": "revogado",
       "eventos": [
         {
-          "tipo": "vigencia",
+          "tipo": "redacao",
           "unidade": "caput",
-          "diploma": null,
+          "diploma": {
+            "especie": "Lei Complementar",
+            "numero": "155",
+            "ano": 2016
+          },
           "trecho": "….2009, republicado em 31.1.2012 e republicado em 6.3.2012. ANEXO I DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006",
-          "literal": "(vigência: 01/01/2012)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "caput",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "155",
-            "ano": 2016
-          },
-          "trecho": "… a 3.600.000,00 11,61% 0,54% 0,54% 1,60% 0,38% 4,60% 3,95% ANEXO I DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006",
           "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -6096,21 +5697,14 @@
           "literal": "(Vigência: 01/01/2018)"
         },
         {
-          "tipo": "vigencia",
+          "tipo": "redacao",
           "unidade": "caput",
-          "diploma": null,
+          "diploma": {
+            "especie": "Lei Complementar",
+            "numero": "155",
+            "ano": 2016
+          },
           "trecho": "…2,00% 33,50% 6a Faixa 13,50% 10,00% 28,27% 6,13% 42,10% - ANEXO II DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006",
-          "literal": "(vigência: 01/01/2012)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "caput",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "155",
-            "ano": 2016
-          },
-          "trecho": "…0.000,00 12,11% 0,54% 0,54% 1,60% 0,38% 4,60% 3,95% 0,50% ANEXO II DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006",
           "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -6121,21 +5715,14 @@
           "literal": "(Vigência: 01/01/2018)"
         },
         {
-          "tipo": "vigencia",
+          "tipo": "redacao",
           "unidade": "caput",
-          "diploma": null,
+          "diploma": {
+            "especie": "Lei Complementar",
+            "numero": "155",
+            "ano": 2016
+          },
           "trecho": "…32,00% 6a Faixa 8,50% 7,50% 20,96% 4,54% 23,50% 35,00% - ANEXO III DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006",
-          "literal": "(vigência: 01/01/2012)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "caput",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "155",
-            "ano": 2016
-          },
-          "trecho": "… 3.600.000,00 17,42% 0,81% 0,79% 2,42% 0,57% 7,83% 5,00% ANEXO III DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006",
           "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -6146,13 +5733,6 @@
           "literal": "(Vigência: 01/01/2018)"
         },
         {
-          "tipo": "vigencia",
-          "unidade": "caput",
-          "diploma": null,
-          "trecho": "…ota efetiva – 5%) x 19,28% (Alíquota efetiva – 5%) x 4,18% (Alíquota efetiva – 5%) x 65,26% Percentual de ISS fixo em 5%",
-          "literal": "(vigência: 01/01/2012)"
-        },
-        {
           "tipo": "redacao",
           "unidade": "caput",
           "diploma": {
@@ -6160,7 +5740,7 @@
             "numero": "155",
             "ano": 2016
           },
-          "trecho": "…00,01 a 3.600.000,00 16,85% 6,12% 2,53% 2,63% 0,57% 5,00% ANEXO IV DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006",
+          "trecho": "…quota efetiva – 5%) x 65,26% Percentual de ISS fixo em 5% ANEXO IV DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006",
           "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -6171,21 +5751,14 @@
           "literal": "(Vigência: 01/01/2018)"
         },
         {
-          "tipo": "vigencia",
+          "tipo": "redacao",
           "unidade": "caput",
-          "diploma": null,
+          "diploma": {
+            "especie": "Lei Complementar",
+            "numero": "155",
+            "ano": 2016
+          },
           "trecho": "…íquota efetiva – 5%) x 6,54% Percentual de ISS fixo em 5% ANEXO V DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006.",
-          "literal": "(vigência: 01/01/2012)"
-        },
-        {
-          "tipo": "redacao",
-          "unidade": "caput",
-          "diploma": {
-            "especie": "Lei Complementar",
-            "numero": "155",
-            "ano": 2016
-          },
-          "trecho": "…100 - I) X P 0,75 X (100 - I - J - K) 100 - I - J - K - L ANEXO V DA LEI COMPLEMENTAR No 123, DE 14 DE DEZEMBRO DE 2006.",
           "literal": "(Redação dada pela Lei Complementar nº 155, de 2016)"
         },
         {
@@ -6223,13 +5796,6 @@
           "diploma": null,
           "trecho": "…I (Incluído pela Lei Complementar nº 147, de 2014) (Produção de efeito) (Revogado pela Lei Complementar nº 155, de 2016)",
           "literal": "(Vigência)"
-        },
-        {
-          "tipo": "vigencia",
-          "unidade": "caput",
-          "diploma": null,
-          "trecho": "… pela Lei Complementar nº 147, de 2014) (Produção de efeito) (Revogado pela Lei Complementar nº 155, de 2016) (Vigência)",
-          "literal": "(Vigência: 1o de janeiro de 2015)"
         }
       ]
     }

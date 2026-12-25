@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_mci.json",
       "colecao": "artigos",
-      "sha256": "95db7c78df8fb529315eedc6e6101adc1b0a4c44353abce9a87c8a00ae616d0c",
+      "sha256": "405cbdda2ebc22add2c0c03276d454492bc9fad34da72bf9c1e9f8638bcfbab3",
       "total_registros": 37,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-12-14T21:10:18+00:00"
     },
     "relacao": {
       "chave": "numero",

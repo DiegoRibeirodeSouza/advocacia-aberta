@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_dl3365.json",
       "colecao": "artigos",
-      "sha256": "69da9fec77be8a4170d76dc165ffb9578fe0a0ac685887aa377c679fadc1931e",
+      "sha256": "4e39299c29dba246cf2d2acfe28ae2ae407e82be03e47a5306b40311629d228d",
       "total_registros": 49,
-      "gerado_em": "2026-08-21T22:36:29+00:00"
+      "gerado_em": "2026-12-14T21:10:11+00:00"
     },
     "relacao": {
       "chave": "numero",

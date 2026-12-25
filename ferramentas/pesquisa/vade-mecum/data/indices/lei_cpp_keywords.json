@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_cpp.json",
       "colecao": "artigos",
-      "sha256": "76966072357dec3d326294515fbe4bc7f85aff5bf19884c8f3301572254fdf07",
+      "sha256": "c7f585d0bea86edc8dde95864f8c011896726d2b7ef66575bf656a9be02113bf",
       "total_registros": 849,
-      "gerado_em": "2026-09-14T13:55:50+00:00"
+      "gerado_em": "2026-12-14T21:10:02+00:00"
     },
     "relacao": {
       "chave": "numero",

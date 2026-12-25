@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l13777.json",
       "colecao": "artigos",
-      "sha256": "f2f8ce0a28c96f4b1308557e16ba4e394c2c22dd012d3016441dd30fc2e2176d",
+      "sha256": "cb27e4083c017b854554bbebec6882c58145eb0745e68dd405018109dfb70b08",
       "total_registros": 3,
-      "gerado_em": "2026-08-21T22:36:32+00:00"
+      "gerado_em": "2026-12-14T21:10:14+00:00"
     },
     "relacao": {
       "chave": "numero",

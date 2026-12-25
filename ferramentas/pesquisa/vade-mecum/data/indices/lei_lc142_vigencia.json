@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_lc142.json",
       "colecao": "artigos",
-      "sha256": "f9fdc26ccf8d083e582588685dab98ef0d3f08dfed44404dabe9a5365e14128b",
+      "sha256": "61e3afd845b437022f38eb63a90633e05633c82df81c52e67d742bc99a1077d3",
       "total_registros": 11,
-      "gerado_em": "2026-08-21T22:36:33+00:00"
+      "gerado_em": "2026-12-14T21:10:16+00:00"
     },
     "relacao": {
       "chave": "numero",

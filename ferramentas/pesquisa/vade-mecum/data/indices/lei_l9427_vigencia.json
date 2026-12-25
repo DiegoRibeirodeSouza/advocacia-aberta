@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l9427.json",
       "colecao": "artigos",
-      "sha256": "c0b9c8435a2f6f848191192fa85fe561b05419b5adc31a21bfd89a871136b267",
+      "sha256": "0c41b159060dc78848d9a8d5375612b55b9659bb23a21431951a4d0891630162",
       "total_registros": 38,
-      "gerado_em": "2026-09-14T13:56:05+00:00"
+      "gerado_em": "2026-11-23T21:53:26+00:00"
     },
     "relacao": {
       "chave": "numero",

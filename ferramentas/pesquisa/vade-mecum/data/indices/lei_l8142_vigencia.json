@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l8142.json",
       "colecao": "artigos",
-      "sha256": "9657ebf2afd3ce15ff1cb69f4d632f1ba0730bd8e0bb82d13f3aad38b9b01388",
+      "sha256": "38e33e1003595d1bf3ff8ee2fd7036e4074f9dd19b87ea32229358fad8c9c0dc",
       "total_registros": 7,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-12-14T21:10:17+00:00"
     },
     "relacao": {
       "chave": "numero",

@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l9787.json",
       "colecao": "artigos",
-      "sha256": "7cfe7a69b890cfc77eb7e0fb9bd93408c458ad959af2c7f6f1433f309c6b9e18",
+      "sha256": "3a2318c1e46a2afd1555577d2cb7a39fc08d6fac430f233d3f825955a593865d",
       "total_registros": 7,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-12-14T21:10:17+00:00"
     },
     "relacao": {
       "chave": "numero",

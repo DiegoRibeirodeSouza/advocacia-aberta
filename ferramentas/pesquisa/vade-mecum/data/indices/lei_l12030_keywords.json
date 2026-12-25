@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l12030.json",
       "colecao": "artigos",
-      "sha256": "aa17a90b3beac2384bd689ed25cce38aaa0c423fa72dae36e1f15b12c589c43d",
+      "sha256": "aa9fbcd787045dd6f587542f315ca0e87a9ef7f643b3f4ad2b2b8526b7ae1d50",
       "total_registros": 6,
-      "gerado_em": "2026-09-14T13:56:06+00:00"
+      "gerado_em": "2026-11-12T19:41:39+00:00"
     },
     "relacao": {
       "chave": "numero",

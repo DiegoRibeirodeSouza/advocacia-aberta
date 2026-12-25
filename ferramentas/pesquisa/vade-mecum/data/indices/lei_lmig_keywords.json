@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_lmig.json",
       "colecao": "artigos",
-      "sha256": "d490098a3263ee0165325a1bac2c89437167eab141f289d56408acddc555f14c",
+      "sha256": "1482a02bc337f1b4d4a638828b131843262246ba292f58510ecb60473d3d98d9",
       "total_registros": 125,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-11-12T19:41:44+00:00"
     },
     "relacao": {
       "chave": "numero",

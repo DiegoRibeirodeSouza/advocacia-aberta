@@ -23,9 +23,9 @@
     "fonte": {
       "arquivo": "lei_l4595.json",
       "colecao": "artigos",
-      "sha256": "f1edc8a6fc46076821c92aab984bc6e998d7891b2d3d06a0dd38632d596c9d99",
+      "sha256": "971d717e1ed96e4a71038cad315fbafc9900d50d8e1b9a72b8523599d17cceb5",
       "total_registros": 65,
-      "gerado_em": "2026-09-14T13:56:05+00:00"
+      "gerado_em": "2026-11-23T21:53:26+00:00"
     },
     "relacao": {
       "chave": "numero",

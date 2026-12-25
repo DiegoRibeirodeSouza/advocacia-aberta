@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_l9434.json",
       "colecao": "artigos",
-      "sha256": "f2ab3c263f0cd58a8f77430d54283aa228a6b539de6ff1b819564fe1e6085d6c",
+      "sha256": "7e8f475cb861b5732e36b69f9744cc30cb7e86a3b204d784f110e9349f8de8c3",
       "total_registros": 29,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-12-14T21:10:17+00:00"
     },
     "relacao": {
       "chave": "numero",

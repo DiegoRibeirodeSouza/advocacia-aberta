@@ -22,9 +22,9 @@
     "fonte": {
       "arquivo": "lei_d7962.json",
       "colecao": "artigos",
-      "sha256": "db9fd8042bd9450da50f990e2194b47df05019f7035c16f2474dd08e3542a735",
+      "sha256": "643b47fda29eb5738a5d32e73119ae3dffa514d6ab00351765b5e0b846b4c193",
       "total_registros": 9,
-      "gerado_em": "2026-07-23"
+      "gerado_em": "2026-12-14T21:10:17+00:00"
     },
     "relacao": {
       "chave": "numero",
